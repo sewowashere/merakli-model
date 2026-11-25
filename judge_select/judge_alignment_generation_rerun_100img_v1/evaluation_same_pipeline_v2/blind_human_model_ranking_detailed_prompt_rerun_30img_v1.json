@@ -1,0 +1,580 @@
+{
+  "meta": {
+    "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+    "seed": 20261020,
+    "sample_ids": [
+      "ade20k_000_ADE_val_00000784.jpg",
+      "ade20k_001_ADE_val_00001151.jpg",
+      "ade20k_002_ADE_val_00000675.jpg",
+      "ade20k_003_ADE_val_00000556.jpg",
+      "ade20k_004_ADE_val_00000374.jpg",
+      "ade20k_005_ADE_val_00001096.jpg",
+      "ade20k_006_ADE_val_00000194.jpg",
+      "ade20k_007_ADE_val_00001126.jpg",
+      "ade20k_008_ADE_val_00001051.jpg",
+      "ade20k_009_ADE_val_00000611.jpg",
+      "coco_000_17959",
+      "coco_001_179112",
+      "coco_002_154087",
+      "coco_003_103585",
+      "coco_004_101780",
+      "coco_005_195842",
+      "coco_006_17207",
+      "coco_007_163117",
+      "coco_008_45472",
+      "coco_009_18837",
+      "flickr30k_000_8016751611.jpg",
+      "flickr30k_001_6978881720.jpg",
+      "flickr30k_002_5498941021.jpg",
+      "flickr30k_003_6563291133.jpg",
+      "flickr30k_004_2169788484.jpg",
+      "flickr30k_005_441212506.jpg",
+      "flickr30k_006_54817316.jpg",
+      "flickr30k_007_2773744784.jpg",
+      "flickr30k_008_2289762817.jpg",
+      "flickr30k_009_4950715878.jpg"
+    ]
+  },
+  "samples": {
+    "ade20k_000_ADE_val_00000784.jpg": {
+      "sample_id": "ade20k_000_ADE_val_00000784.jpg",
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_000_ADE_val_00000784.jpg.jpg",
+      "blind_mapping": {
+        "A": "openrouter_claude_opus55",
+        "B": "gemma4b",
+        "C": "openrouter_gpt56_sol",
+        "D": "qwen4b",
+        "E": "openrouter_gemini31pro"
+      },
+      "ranks": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 4
+      }
+    },
+    "ade20k_001_ADE_val_00001151.jpg": {
+      "sample_id": "ade20k_001_ADE_val_00001151.jpg",
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_001_ADE_val_00001151.jpg.jpg",
+      "blind_mapping": {
+        "A": "openrouter_gpt56_sol",
+        "B": "gemma4b",
+        "C": "openrouter_gemini31pro",
+        "D": "openrouter_claude_opus55",
+        "E": "qwen4b"
+      },
+      "ranks": {
+        "A": 4,
+        "B": 3,
+        "C": 1,
+        "D": 2,
+        "E": 5
+      }
+    },
+    "ade20k_002_ADE_val_00000675.jpg": {
+      "sample_id": "ade20k_002_ADE_val_00000675.jpg",
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_002_ADE_val_00000675.jpg.jpg",
+      "blind_mapping": {
+        "A": "gemma4b",
+        "B": "openrouter_gemini31pro",
+        "C": "openrouter_gpt56_sol",
+        "D": "qwen4b",
+        "E": "openrouter_claude_opus55"
+      },
+      "ranks": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 1
+      }
+    },
+    "ade20k_003_ADE_val_00000556.jpg": {
+      "sample_id": "ade20k_003_ADE_val_00000556.jpg",
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_003_ADE_val_00000556.jpg.jpg",
+      "blind_mapping": {
+        "A": "openrouter_gpt56_sol",
+        "B": "openrouter_claude_opus55",
+        "C": "gemma4b",
+        "D": "openrouter_gemini31pro",
+        "E": "qwen4b"
+      },
+      "ranks": {
+        "A": 2,
+        "B": 4,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      }
+    },
+    "ade20k_004_ADE_val_00000374.jpg": {
+      "sample_id": "ade20k_004_ADE_val_00000374.jpg",
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_004_ADE_val_00000374.jpg.jpg",
+      "blind_mapping": {
+        "A": "openrouter_claude_opus55",
+        "B": "openrouter_gemini31pro",
+        "C": "openrouter_gpt56_sol",
+        "D": "qwen4b",
+        "E": "gemma4b"
+      },
+      "ranks": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 5
+      }
+    },
+    "ade20k_005_ADE_val_00001096.jpg": {
+      "sample_id": "ade20k_005_ADE_val_00001096.jpg",
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_005_ADE_val_00001096.jpg.jpg",
+      "blind_mapping": {
+        "A": "openrouter_gpt56_sol",
+        "B": "openrouter_claude_opus55",
+        "C": "openrouter_gemini31pro",
+        "D": "gemma4b",
+        "E": "qwen4b"
+      },
+      "ranks": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 4
+      }
+    },
+    "ade20k_006_ADE_val_00000194.jpg": {
+      "sample_id": "ade20k_006_ADE_val_00000194.jpg",
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_006_ADE_val_00000194.jpg.jpg",
+      "blind_mapping": {
+        "A": "openrouter_gpt56_sol",
+        "B": "openrouter_claude_opus55",
+        "C": "gemma4b",
+        "D": "qwen4b",
+        "E": "openrouter_gemini31pro"
+      },
+      "ranks": {
+        "A": 4,
+        "B": 1,
+        "C": 5,
+        "D": 2,
+        "E": 3
+      }
+    },
+    "ade20k_007_ADE_val_00001126.jpg": {
+      "sample_id": "ade20k_007_ADE_val_00001126.jpg",
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_007_ADE_val_00001126.jpg.jpg",
+      "blind_mapping": {
+        "A": "qwen4b",
+        "B": "openrouter_gpt56_sol",
+        "C": "openrouter_gemini31pro",
+        "D": "gemma4b",
+        "E": "openrouter_claude_opus55"
+      },
+      "ranks": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      }
+    },
+    "ade20k_008_ADE_val_00001051.jpg": {
+      "sample_id": "ade20k_008_ADE_val_00001051.jpg",
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_008_ADE_val_00001051.jpg.jpg",
+      "blind_mapping": {
+        "A": "openrouter_claude_opus55",
+        "B": "gemma4b",
+        "C": "openrouter_gpt56_sol",
+        "D": "openrouter_gemini31pro",
+        "E": "qwen4b"
+      },
+      "ranks": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "D": 1,
+        "E": 5
+      }
+    },
+    "ade20k_009_ADE_val_00000611.jpg": {
+      "sample_id": "ade20k_009_ADE_val_00000611.jpg",
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_009_ADE_val_00000611.jpg.jpg",
+      "blind_mapping": {
+        "A": "openrouter_gpt56_sol",
+        "B": "gemma4b",
+        "C": "openrouter_gemini31pro",
+        "D": "openrouter_claude_opus55",
+        "E": "qwen4b"
+      },
+      "ranks": {
+        "A": 2,
+        "B": 4,
+        "C": 3,
+        "D": 1,
+        "E": 5
+      }
+    },
+    "coco_000_17959": {
+      "sample_id": "coco_000_17959",
+      "image_path": "images/benchmark_100_v1/coco/coco_000_17959.jpg",
+      "blind_mapping": {
+        "A": "openrouter_gpt56_sol",
+        "B": "gemma4b",
+        "C": "openrouter_claude_opus55",
+        "D": "qwen4b",
+        "E": "openrouter_gemini31pro"
+      },
+      "ranks": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 4,
+        "E": 3
+      }
+    },
+    "coco_001_179112": {
+      "sample_id": "coco_001_179112",
+      "image_path": "images/benchmark_100_v1/coco/coco_001_179112.jpg",
+      "blind_mapping": {
+        "A": "openrouter_gpt56_sol",
+        "B": "openrouter_claude_opus55",
+        "C": "qwen4b",
+        "D": "openrouter_gemini31pro",
+        "E": "gemma4b"
+      },
+      "ranks": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 4,
+        "E": 3
+      }
+    },
+    "coco_002_154087": {
+      "sample_id": "coco_002_154087",
+      "image_path": "images/benchmark_100_v1/coco/coco_002_154087.jpg",
+      "blind_mapping": {
+        "A": "openrouter_gemini31pro",
+        "B": "qwen4b",
+        "C": "openrouter_claude_opus55",
+        "D": "gemma4b",
+        "E": "openrouter_gpt56_sol"
+      },
+      "ranks": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 4
+      }
+    },
+    "coco_003_103585": {
+      "sample_id": "coco_003_103585",
+      "image_path": "images/benchmark_100_v1/coco/coco_003_103585.jpg",
+      "blind_mapping": {
+        "A": "openrouter_claude_opus55",
+        "B": "gemma4b",
+        "C": "openrouter_gemini31pro",
+        "D": "qwen4b",
+        "E": "openrouter_gpt56_sol"
+      },
+      "ranks": {
+        "A": 4,
+        "B": 2,
+        "C": 1,
+        "D": 5,
+        "E": 3
+      }
+    },
+    "coco_004_101780": {
+      "sample_id": "coco_004_101780",
+      "image_path": "images/benchmark_100_v1/coco/coco_004_101780.jpg",
+      "blind_mapping": {
+        "A": "qwen4b",
+        "B": "gemma4b",
+        "C": "openrouter_gpt56_sol",
+        "D": "openrouter_gemini31pro",
+        "E": "openrouter_claude_opus55"
+      },
+      "ranks": {
+        "A": 5,
+        "B": 2,
+        "C": 4,
+        "D": 3,
+        "E": 1
+      }
+    },
+    "coco_005_195842": {
+      "sample_id": "coco_005_195842",
+      "image_path": "images/benchmark_100_v1/coco/coco_005_195842.jpg",
+      "blind_mapping": {
+        "A": "openrouter_gpt56_sol",
+        "B": "gemma4b",
+        "C": "openrouter_gemini31pro",
+        "D": "qwen4b",
+        "E": "openrouter_claude_opus55"
+      },
+      "ranks": {
+        "A": 5,
+        "B": 3,
+        "C": 2,
+        "D": 4,
+        "E": 1
+      }
+    },
+    "coco_006_17207": {
+      "sample_id": "coco_006_17207",
+      "image_path": "images/benchmark_100_v1/coco/coco_006_17207.jpg",
+      "blind_mapping": {
+        "A": "gemma4b",
+        "B": "qwen4b",
+        "C": "openrouter_gemini31pro",
+        "D": "openrouter_gpt56_sol",
+        "E": "openrouter_claude_opus55"
+      },
+      "ranks": {
+        "A": 5,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      }
+    },
+    "coco_007_163117": {
+      "sample_id": "coco_007_163117",
+      "image_path": "images/benchmark_100_v1/coco/coco_007_163117.jpg",
+      "blind_mapping": {
+        "A": "qwen4b",
+        "B": "openrouter_gpt56_sol",
+        "C": "openrouter_gemini31pro",
+        "D": "gemma4b",
+        "E": "openrouter_claude_opus55"
+      },
+      "ranks": {
+        "A": 5,
+        "B": 3,
+        "C": 2,
+        "D": 4,
+        "E": 1
+      }
+    },
+    "coco_008_45472": {
+      "sample_id": "coco_008_45472",
+      "image_path": "images/benchmark_100_v1/coco/coco_008_45472.jpg",
+      "blind_mapping": {
+        "A": "qwen4b",
+        "B": "openrouter_claude_opus55",
+        "C": "openrouter_gpt56_sol",
+        "D": "gemma4b",
+        "E": "openrouter_gemini31pro"
+      },
+      "ranks": {
+        "A": 5,
+        "B": 3,
+        "C": 4,
+        "D": 2,
+        "E": 1
+      }
+    },
+    "coco_009_18837": {
+      "sample_id": "coco_009_18837",
+      "image_path": "images/benchmark_100_v1/coco/coco_009_18837.jpg",
+      "blind_mapping": {
+        "A": "openrouter_gemini31pro",
+        "B": "gemma4b",
+        "C": "openrouter_claude_opus55",
+        "D": "qwen4b",
+        "E": "openrouter_gpt56_sol"
+      },
+      "ranks": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 3
+      }
+    },
+    "flickr30k_000_8016751611.jpg": {
+      "sample_id": "flickr30k_000_8016751611.jpg",
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_000_8016751611.jpg.jpg",
+      "blind_mapping": {
+        "A": "openrouter_claude_opus55",
+        "B": "openrouter_gemini31pro",
+        "C": "gemma4b",
+        "D": "qwen4b",
+        "E": "openrouter_gpt56_sol"
+      },
+      "ranks": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 4,
+        "E": 5
+      }
+    },
+    "flickr30k_001_6978881720.jpg": {
+      "sample_id": "flickr30k_001_6978881720.jpg",
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_001_6978881720.jpg.jpg",
+      "blind_mapping": {
+        "A": "openrouter_claude_opus55",
+        "B": "qwen4b",
+        "C": "openrouter_gpt56_sol",
+        "D": "openrouter_gemini31pro",
+        "E": "gemma4b"
+      },
+      "ranks": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 4
+      }
+    },
+    "flickr30k_002_5498941021.jpg": {
+      "sample_id": "flickr30k_002_5498941021.jpg",
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_002_5498941021.jpg.jpg",
+      "blind_mapping": {
+        "A": "qwen4b",
+        "B": "gemma4b",
+        "C": "openrouter_gemini31pro",
+        "D": "openrouter_gpt56_sol",
+        "E": "openrouter_claude_opus55"
+      },
+      "ranks": {
+        "A": 5,
+        "B": 4,
+        "C": 2,
+        "D": 1,
+        "E": 3
+      }
+    },
+    "flickr30k_003_6563291133.jpg": {
+      "sample_id": "flickr30k_003_6563291133.jpg",
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_003_6563291133.jpg.jpg",
+      "blind_mapping": {
+        "A": "openrouter_gemini31pro",
+        "B": "openrouter_claude_opus55",
+        "C": "openrouter_gpt56_sol",
+        "D": "gemma4b",
+        "E": "qwen4b"
+      },
+      "ranks": {
+        "A": 4,
+        "B": 2,
+        "C": 1,
+        "D": 5,
+        "E": 3
+      }
+    },
+    "flickr30k_004_2169788484.jpg": {
+      "sample_id": "flickr30k_004_2169788484.jpg",
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_004_2169788484.jpg.jpg",
+      "blind_mapping": {
+        "A": "gemma4b",
+        "B": "openrouter_gpt56_sol",
+        "C": "qwen4b",
+        "D": "openrouter_claude_opus55",
+        "E": "openrouter_gemini31pro"
+      },
+      "ranks": {
+        "A": 4,
+        "B": 3,
+        "C": 5,
+        "D": 1,
+        "E": 2
+      }
+    },
+    "flickr30k_005_441212506.jpg": {
+      "sample_id": "flickr30k_005_441212506.jpg",
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_005_441212506.jpg.jpg",
+      "blind_mapping": {
+        "A": "qwen4b",
+        "B": "openrouter_gpt56_sol",
+        "C": "gemma4b",
+        "D": "openrouter_gemini31pro",
+        "E": "openrouter_claude_opus55"
+      },
+      "ranks": {
+        "A": 4,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 1
+      }
+    },
+    "flickr30k_006_54817316.jpg": {
+      "sample_id": "flickr30k_006_54817316.jpg",
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_006_54817316.jpg.jpg",
+      "blind_mapping": {
+        "A": "openrouter_gemini31pro",
+        "B": "openrouter_claude_opus55",
+        "C": "gemma4b",
+        "D": "openrouter_gpt56_sol",
+        "E": "qwen4b"
+      },
+      "ranks": {
+        "A": 2,
+        "B": 1,
+        "C": 4,
+        "D": 3,
+        "E": 5
+      }
+    },
+    "flickr30k_007_2773744784.jpg": {
+      "sample_id": "flickr30k_007_2773744784.jpg",
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_007_2773744784.jpg.jpg",
+      "blind_mapping": {
+        "A": "openrouter_claude_opus55",
+        "B": "gemma4b",
+        "C": "qwen4b",
+        "D": "openrouter_gpt56_sol",
+        "E": "openrouter_gemini31pro"
+      },
+      "ranks": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "D": 1,
+        "E": 2
+      }
+    },
+    "flickr30k_008_2289762817.jpg": {
+      "sample_id": "flickr30k_008_2289762817.jpg",
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_008_2289762817.jpg.jpg",
+      "blind_mapping": {
+        "A": "openrouter_gemini31pro",
+        "B": "qwen4b",
+        "C": "openrouter_gpt56_sol",
+        "D": "openrouter_claude_opus55",
+        "E": "gemma4b"
+      },
+      "ranks": {
+        "A": 1,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 5
+      }
+    },
+    "flickr30k_009_4950715878.jpg": {
+      "sample_id": "flickr30k_009_4950715878.jpg",
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_009_4950715878.jpg.jpg",
+      "blind_mapping": {
+        "A": "gemma4b",
+        "B": "qwen4b",
+        "C": "openrouter_claude_opus55",
+        "D": "openrouter_gpt56_sol",
+        "E": "openrouter_gemini31pro"
+      },
+      "ranks": {
+        "A": 4,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      }
+    }
+  }
+}

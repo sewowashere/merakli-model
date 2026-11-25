@@ -1,0 +1,26 @@
+{
+  "identity": {
+    "seed": 42,
+    "source": {
+      "ad": "openimages",
+      "split": "train",
+      "csv_url": "https://storage.googleapis.com/openimages/2018_04/train/train-images-boxable-with-rotation.csv",
+      "gorsel_url": "https://s3.amazonaws.com/open-images-dataset/{split}/{id}.jpg"
+    },
+    "validation_model": "gemini-3.1-flash-lite",
+    "teacher_model": "gemini-3.8-flash",
+    "sicaklik_uretim": 0.8,
+    "maksimum_gorsel_boyutu": 896,
+    "galeri_boyutu": 300,
+    "prompt_surumu": "judge_aligned_curiosity_v1_noleak",
+    "prompt_sha256": "df486ac4cc78bd9549e1885aba5ee731db142c6bb97a358c62a1f8c9c0a10206"
+  },
+  "provenance": {
+    "pool_csv": {
+      "etag": "\"a4ac0bcedb5c2df4d1b1230dc6b41b8f\"",
+      "content_length": "638407721",
+      "last_modified": "Thu, 17 May 2018 14:33:46 GMT",
+      "csv_url": "https://storage.googleapis.com/openimages/2018_04/train/train-images-boxable-with-rotation.csv"
+    }
+  }
+}

@@ -1,0 +1,982 @@
+{
+  "ade20k_000_ADE_val_00000784.jpg": {
+    "source_dataset": "ade20k",
+    "evidence_type": "annotation_derived",
+    "texts": [
+      "Scene: outdoor, urban, street. Visible objects: sky, building, edifice, car, auto, automobile, machine, motorcar, bus, autobus, coach, charabanc, double-decker, jitney, motorbus, motorcoach, omnibus, passenger vehicle, person, individual, someone, somebody, mortal, soul, bicycle, bike, wheel, cycle, sidewalk, pavement, road, route, manhole, balcony, window, streetlight, street lamp, license plate, wheel, taillight, mirror, rim, door, head"
+    ]
+  },
+  "ade20k_001_ADE_val_00001151.jpg": {
+    "source_dataset": "ade20k",
+    "evidence_type": "annotation_derived",
+    "texts": [
+      "Scene: indoor, home or hotel, bedroom. Visible objects: ceiling, wall, windowpane, window, wardrobe, closet, press, cabinet, mirror, plaything, toy, chair, bed, canopy, stool, floor, flooring, blanket, cover. Visible attributes: floor, flooring: carpet"
+    ]
+  },
+  "ade20k_002_ADE_val_00000675.jpg": {
+    "source_dataset": "ade20k",
+    "evidence_type": "annotation_derived",
+    "texts": [
+      "Scene: unclassified. Visible objects: sky, hill, earth, ground, tree, plant, flora, plant life. Visible attributes: earth, ground: semidesert"
+    ]
+  },
+  "ade20k_003_ADE_val_00000556.jpg": {
+    "source_dataset": "ade20k",
+    "evidence_type": "annotation_derived",
+    "texts": [
+      "Scene: outdoor, nature landscape, mountain_path. Visible objects: sky, mountain, mount, plant, flora, plant life, tree, path, person, individual, someone, somebody, mortal, soul, head. Visible attributes: person, individual, someone, somebody, mortal, soul: walking"
+    ]
+  },
+  "ade20k_004_ADE_val_00000374.jpg": {
+    "source_dataset": "ade20k",
+    "evidence_type": "annotation_derived",
+    "texts": [
+      "Scene: indoor, home or hotel, game_room. Visible objects: ceiling, wall, windowpane, window, ottoman, pouf, pouffe, puff, hassock, painting, picture, pool table, billiard table, snooker table, lamp, coffee table, cocktail table, light, light source, grill, grille, grillwork, floor, flooring, curtain, drape, drapery, mantle, pall, corner pocket, side pocket, bed, leg, switch, electric switch, electrical switch, vent, venthole, vent-hole, blowhole. Visible attributes: painting, picture: painting; lamp: on; light, light source: on; floor, flooring: carpet; curtain, drape, drapery, mantle, pall: valance; bed: cloth"
+    ]
+  },
+  "ade20k_005_ADE_val_00001096.jpg": {
+    "source_dataset": "ade20k",
+    "evidence_type": "annotation_derived",
+    "texts": [
+      "Scene: indoor, home or hotel, bathroom. Visible objects: wall, screen door, screen, shower stall, shower bath, toilet, can, commode, crapper, pot, potty, stool, throne, pipe, toilet tissue, toilet paper, bathroom tissue, bucket, pail, sink, towel, rug, carpet, carpeting, floor, flooring, cistern, lid, flusher, tank lid, pedestal, bowl. Visible attributes: wall: tile; sink: pedestal; floor, flooring: tile; cistern: tank; flusher: button"
+    ]
+  },
+  "ade20k_006_ADE_val_00000194.jpg": {
+    "source_dataset": "ade20k",
+    "evidence_type": "annotation_derived",
+    "texts": [
+      "Scene: outdoor, nature landscape, botanical_garden. Visible objects: sky, tree, plant, flora, plant life, grass"
+    ]
+  },
+  "ade20k_007_ADE_val_00001126.jpg": {
+    "source_dataset": "ade20k",
+    "evidence_type": "annotation_derived",
+    "texts": [
+      "Scene: indoor, home or hotel, bedroom. Visible objects: ceiling, wall, windowpane, window, ottoman, pouf, pouffe, puff, hassock, table, bed, pillow, cushion, telephone, phone, telephone set, book, vase, clock, flower, floor, flooring, pane, door, drawer, knob, handle, face, chandelier, pendant, pendent, bulb, light source, sconce, shade, arm, backplate, headboard, side rail, leg, hand. Visible attributes: bed: double; pillow: smooth,white; cushion: stamping; floor, flooring: wood; pane: glass; chandelier, pendant, pendent: direct,general,on,volumetric; sconce: direct,general,off,punctual; shade: opaque; hand: hours; hand: minutes"
+    ]
+  },
+  "ade20k_008_ADE_val_00001051.jpg": {
+    "source_dataset": "ade20k",
+    "evidence_type": "annotation_derived",
+    "texts": [
+      "Scene: indoor, work place, auto_factory. Visible objects: car, auto, automobile, machine, motorcar, floor, flooring, fence, fencing, machine, box, pipe, pipage, piping, structure, wall, cabinet. Visible attributes: car, auto, automobile, machine, motorcar: under construction; fence, fencing: wire; machine: gauges; machine: car assembly,robot"
+    ]
+  },
+  "ade20k_009_ADE_val_00000611.jpg": {
+    "source_dataset": "ade20k",
+    "evidence_type": "annotation_derived",
+    "texts": [
+      "Scene: unclassified. Visible objects: tree, grass, water, boat, person, individual, someone, somebody, mortal, soul. Visible attributes: person, individual, someone, somebody, mortal, soul: standing"
+    ]
+  },
+  "ade20k_010_ADE_val_00000175.jpg": {
+    "source_dataset": "ade20k",
+    "evidence_type": "annotation_derived",
+    "texts": [
+      "Scene: indoor, home or hotel, bedroom. Visible objects: ceiling, wall, door frame, door, heater, warmer, windowpane, window, curtain, drape, drapery, mantle, pall, laptop, laptop computer, desk, swivel chair, chest of drawers, chest, bureau, dresser, bed, lamp, bulb, shade, cord, floor, flooring, sash, pane, handle, drawer, hanger. Visible attributes: windowpane, window: casement; chest of drawers, chest, bureau, dresser: wicker; lamp: direct,general,off,volumetric; shade: opaque; floor, flooring: wood; pane: glass"
+    ]
+  },
+  "ade20k_011_ADE_val_00001334.jpg": {
+    "source_dataset": "ade20k",
+    "evidence_type": "annotation_derived",
+    "texts": [
+      "Scene: outdoor, urban, driveway. Visible objects: sky, house, plant, flora, plant life, palm, palm tree, tree, grass, road, route, window, roof. Visible attributes: roof: slate"
+    ]
+  },
+  "ade20k_012_ADE_val_00001270.jpg": {
+    "source_dataset": "ade20k",
+    "evidence_type": "annotation_derived",
+    "texts": [
+      "Scene: indoor, work place, conference_room. Visible objects: cabinet, table, chair, wall, floor, flooring, top. Visible attributes: table: conference table; floor, flooring: carpet"
+    ]
+  },
+  "ade20k_013_ADE_val_00000795.jpg": {
+    "source_dataset": "ade20k",
+    "evidence_type": "annotation_derived",
+    "texts": [
+      "Scene: outdoor, urban, street. Visible objects: building, edifice, road, route, car, auto, automobile, machine, motorcar, sidewalk, pavement, double door, door, window, awning, sunshade, sunblind, tree, trade name, brand name, brand, marque, ashcan, trash can, garbage can, wastebin, ash bin, ash-bin, ashbin, dustbin, trash barrel, trash bin, wheel, banner, streamer, rim, headlight, mirror, taillight, license plate, handle"
+    ]
+  },
+  "ade20k_014_ADE_val_00000362.jpg": {
+    "source_dataset": "ade20k",
+    "evidence_type": "annotation_derived",
+    "texts": [
+      "Scene: outdoor, nature landscape, forest broadleaf. Visible objects: tree, animal, animate being, beast, brute, creature, fauna, plant, flora, plant life. Visible attributes: tree: fallen,trunk; animal, animate being, beast, brute, creature, fauna: monkey"
+    ]
+  },
+  "ade20k_015_ADE_val_00000940.jpg": {
+    "source_dataset": "ade20k",
+    "evidence_type": "annotation_derived",
+    "texts": [
+      "Scene: indoor, home or hotel, bedroom. Visible objects: lamp, shade, column, base, light source, highlight, railing, rail, wall, door frame, door, knob, latch, blanket, cover, switch, electric switch, electrical switch, cabinet, clock, bed, footboard, leg, headboard, pillow, wheel, chest of drawers, chest, bureau, dresser, drawer, top, skirt, floor, flooring. Visible attributes: lamp: direct,general,on,volumetric; shade: translucent; clock: digital; bed: double size; chest of drawers, chest, bureau, dresser: wood; floor, flooring: carpet"
+    ]
+  },
+  "ade20k_016_ADE_val_00001951.jpg": {
+    "source_dataset": "ade20k",
+    "evidence_type": "annotation_derived",
+    "texts": [
+      "Scene: outdoor, urban, doorway outdoor. Visible objects: door, wall, floor, flooring, knob, pane, entry phone. Visible attributes: pane: glass"
+    ]
+  },
+  "ade20k_017_ADE_val_00000254.jpg": {
+    "source_dataset": "ade20k",
+    "evidence_type": "annotation_derived",
+    "texts": [
+      "Scene: indoor, cultural, cloister indoor. Visible objects: column, pillar, stairs, steps, floor, flooring, wall"
+    ]
+  },
+  "ade20k_018_ADE_val_00001148.jpg": {
+    "source_dataset": "ade20k",
+    "evidence_type": "annotation_derived",
+    "texts": [
+      "Scene: indoor, home or hotel, bedroom. Visible objects: windowpane, window, bed, shelf, wall, column, pillar, skirting board, floor, flooring, wall socket, wall plug, electric outlet, electrical outlet, outlet, electric receptacle. Visible attributes: windowpane, window: single hung; floor, flooring: wood"
+    ]
+  },
+  "ade20k_019_ADE_val_00000568.jpg": {
+    "source_dataset": "ade20k",
+    "evidence_type": "annotation_derived",
+    "texts": [
+      "Scene: unclassified. Visible objects: building, edifice, sky, tree, field, road, route, path, window, poster, posting, placard, notice, bill, card, door, table, plant, flora, plant life, rock, stone, signboard, sign, chimney, roof, ashcan, trash can, garbage can, wastebin, ash bin, ash-bin, ashbin, dustbin, trash barrel, trash bin, pot, flowerpot, mountain, mount"
+    ]
+  },
+  "ade20k_020_ADE_val_00000780.jpg": {
+    "source_dataset": "ade20k",
+    "evidence_type": "annotation_derived",
+    "texts": [
+      "Scene: outdoor, urban, street. Visible objects: car, auto, automobile, machine, motorcar, tree, road, route, building, edifice, plant, flora, plant life, wall, stairway, staircase, railing, rail, door, railing, streetlight, street lamp, sidewalk, pavement, window, wheel, rim, taillight, license plate, balcony, signboard, sign"
+    ]
+  },
+  "ade20k_021_ADE_val_00000313.jpg": {
+    "source_dataset": "ade20k",
+    "evidence_type": "annotation_derived",
+    "texts": [
+      "Scene: indoor, home or hotel, dining_room. Visible objects: painting, picture, lamp, chair, fork, spoon, armchair, ceiling, wall, folding screen, windowpane, window, curtain, drape, drapery, mantle, pall, table, floor, flooring, plant, flora, plant life, plate, napkin, table napkin, serviette, vase, flower, cushion, earmuffs, arm, seat cushion, knife, place mat, figurine, statuette, glass, drinking glass, rod, ottoman, pouf, pouffe, puff, hassock, back, seat, skirt. Visible attributes: painting, picture: painting; lamp: off; floor, flooring: carpet; painting, picture: photo"
+    ]
+  },
+  "ade20k_022_ADE_val_00000853.jpg": {
+    "source_dataset": "ade20k",
+    "evidence_type": "annotation_derived",
+    "texts": [
+      "Scene: outdoor, urban, street. Visible objects: person, individual, someone, somebody, mortal, soul, tree, building, edifice, sidewalk, pavement, road, route, car, auto, automobile, machine, motorcar, parking meter, window, signboard, sign, sky, door, column, wheel, mirror, plant, flora, plant life, streetlight, street lamp, rim, headlight, handle, taillight, ashcan, trash can, garbage can, wastebin, ash bin, ash-bin, ashbin, dustbin, trash barrel, trash bin, chimney, shop window, head. Visible attributes: person, individual, someone, somebody, mortal, soul: walking; door: metal"
+    ]
+  },
+  "ade20k_023_ADE_val_00001303.jpg": {
+    "source_dataset": "ade20k",
+    "evidence_type": "annotation_derived",
+    "texts": [
+      "Scene: indoor, transportation, dinette vehicle. Visible objects: wall, cabinet, seat, floor, flooring, table, stool, windowpane, window, mug, plate, sash, muntin, pane, stile, rail, back pillow, seat cushion, top, leg. Visible attributes: floor, flooring: tile; windowpane, window: sliding; pane: glass"
+    ]
+  },
+  "ade20k_024_ADE_val_00000472.jpg": {
+    "source_dataset": "ade20k",
+    "evidence_type": "annotation_derived",
+    "texts": [
+      "Scene: indoor, home or hotel, kitchen. Visible objects: pepper shaker, bowl, mug, stove, kitchen stove, range, kitchen range, cooking stove, kettle, boiler, oven, microwave, microwave oven, book, dishrag, dishcloth, refrigerator, icebox, glass, drinking glass, bottle, food, solid food, drawer, tray, cabinet, spoon, windowpane, window, flower, plate, fruit, bread, breadstuff, staff of life, light, light source, plant, flora, plant life, work surface, frying pan, table, knife, chair, door, ceiling, floor, flooring, stool, wall, vase, knob, burner, dial, handle, button panel, switch, electric switch, electrical switch. Visible attributes: refrigerator, icebox: wine; glass, drinking glass: wine; food, solid food: cheese; windowpane, window: sliding; fruit: grapes; light, light source: on; food, solid food: broccoli; food, solid food: potatoes; floor, flooring: tile"
+    ]
+  },
+  "ade20k_025_ADE_val_00000755.jpg": {
+    "source_dataset": "ade20k",
+    "evidence_type": "annotation_derived",
+    "texts": [
+      "Scene: outdoor, urban, skyscraper. Visible objects: sky, building, edifice, skyscraper, tree, palm, palm tree, window"
+    ]
+  },
+  "ade20k_026_ADE_val_00000206.jpg": {
+    "source_dataset": "ade20k",
+    "evidence_type": "annotation_derived",
+    "texts": [
+      "Scene: outdoor, urban, building_facade. Visible objects: building, edifice, sidewalk, pavement, road, route, double door, garage door, window, shop window, balcony, car, auto, automobile, machine, motorcar, pane, pane of glass, window glass. Visible attributes: pane, pane of glass, window glass: glass"
+    ]
+  },
+  "ade20k_027_ADE_val_00001847.jpg": {
+    "source_dataset": "ade20k",
+    "evidence_type": "annotation_derived",
+    "texts": [
+      "Scene: outdoor, urban, street. Visible objects: signboard, sign, car, auto, automobile, machine, motorcar, chimney, window, door, building, edifice, wheel, stairs, steps, sidewalk, pavement, tree, road, route, sky, plant, flora, plant life, pole, railing, rail, fence, fencing, rim, taillight, headlight, balcony, handle, steps, wall, roof, traffic light, traffic signal, stoplight"
+    ]
+  },
+  "ade20k_028_ADE_val_00000635.jpg": {
+    "source_dataset": "ade20k",
+    "evidence_type": "annotation_derived",
+    "texts": [
+      "Scene: unclassified. Visible objects: curtain, drape, drapery, mantle, pall, wall, bed, shelf"
+    ]
+  },
+  "ade20k_029_ADE_val_00000944.jpg": {
+    "source_dataset": "ade20k",
+    "evidence_type": "annotation_derived",
+    "texts": [
+      "Scene: indoor, cultural, clock_tower indoor. Visible objects: wall, gear, clock"
+    ]
+  },
+  "coco_000_17959": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A large kite with three orange, white and black fish.",
+      "Some large streamers, some look like a clown fish.",
+      "Several large fish balloons hanging from poles outside.",
+      "A lush green field full of people flying kites.",
+      "many large kites flying in the sky"
+    ]
+  },
+  "coco_001_179112": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A young woman takes a self portrait in the mirror.",
+      "A woman takes a self portrait in a mirror",
+      "Woman taking her picture in a mirror with her cell phone.",
+      "Woman posing for a picture while holding a cellphone.",
+      "A woman holding a smart phone in a room."
+    ]
+  },
+  "coco_002_154087": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A group of people standing on a snow covered hill.",
+      "Canadian flags flying along a fence where people are standing in snow.",
+      "People are standing on top of a snowy hill.",
+      "People stand near some Canadian flags at the base of a mountain.",
+      "People standing near a fence in the snow with Canadian flags flying."
+    ]
+  },
+  "coco_003_103585": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A bathroom with two sinks sitting under mirrors.",
+      "A picture of double sinks in a bathroom.",
+      "a bathroom with two sinks with a light on above them.",
+      "A toilet with two sinks and mirrors with lights on",
+      "A clean bathroom with mirrors, sinks, and a toilet."
+    ]
+  },
+  "coco_004_101780": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A giraffe eating some leaves from a tree at the zoo",
+      "A giraffe standing under a large tree in an enclosed area.",
+      "A group of animals that are by a tree.",
+      "A zoo giraffe enjoys a treat from a hanging basket",
+      "A giraffe reaching for a tree branch on a sandy zoo lot."
+    ]
+  },
+  "coco_005_195842": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A person playing the Nintendo Wii in their messy living room",
+      "a room that has a lady with a remote in hand",
+      "A woman in a messy living room playing the Wii.",
+      "a person standing in a living room with a remote control",
+      "a man plays Wii Sports boxing in a very messy living room"
+    ]
+  },
+  "coco_006_17207": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A bus stuck in traffic on a busy highway.",
+      "A bus with a flat tire sitting in traffic on a street.",
+      "a yellow white and red bus lost a wheel",
+      "A passenger bus that is leaning to the right.",
+      "A white bus with a flat tire sitting next to a bench."
+    ]
+  },
+  "coco_007_163117": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A large group of people in a field with kites.",
+      "Large crowd gathered to watch decorative a fleet of decorative kites.",
+      "A group of people are flying kites on a crowded field.",
+      "The people are flying the kites in the sky.",
+      "A crowd of people standing on a field flying kites."
+    ]
+  },
+  "coco_008_45472": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A table with some oranges and some cups.",
+      "A table with five red cups, a pineapple and some oranges on a plate",
+      "there is a pineapple besides a plate of oranges and a small bowl",
+      "A pineapple and some oranges sit on a table.",
+      "A pineapple next to some oranges, incense sticks and cups."
+    ]
+  },
+  "coco_009_18837": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A green utility truck is parked on a street while a man climbs inside.",
+      "some people sitting on top of a green truck as another man tries to get in it",
+      "A large truck on a city street with two works sitting on top and one worker climbing in through door.",
+      "a man is sitting on top of a green truck",
+      "a truck with an open door and two people sitting on top"
+    ]
+  },
+  "coco_010_125472": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A man flying through the air while riding a skateboard.",
+      "A man is doing tricks on a skateboard.",
+      "A skateboarder jumps while trying to perform a trick.",
+      "a man in the air standing above the skateboard",
+      "a person attempting a jump with a skateboard"
+    ]
+  },
+  "coco_011_224675": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A woman standing next to a man kneeling down on the ground.",
+      "A woman and a boy untangling a kite on a street.",
+      "A woman and man hold parts of a kite together.",
+      "A man and a lady on the street with an umbrella.",
+      "a woman and a man are putting together a kite"
+    ]
+  },
+  "coco_012_170893": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A dog is standing next to a toilet playing with tissue",
+      "A dog in the bathroom reaching for the toilet paper.",
+      "A yellow dog smelling the toilet paper in a bathroom.",
+      "A dog uses its mouth to grab toilet paper off of the roll.",
+      "a dog eating toilet paper from the toilet paper holder"
+    ]
+  },
+  "coco_013_176606": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A goat alongside a house, trying to go through the bushes",
+      "A sheep standing up against the side of a house covered in grass.",
+      "A goat stands on its high legs and leans against a grassy bank.",
+      "A goat leans propped against a grassy surface.",
+      "A WHITE GOAT CLIMBING UP TO EAT SOME GRASS"
+    ]
+  },
+  "coco_014_166642": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "An elephant standing on top of a rocky hillside.",
+      "An elephant standing on rocks next to a wood bridge.",
+      "The grey elephant is walking between the rocks",
+      "An elephant that is standing in an enclosure.",
+      "an elephant in captivity with trees in the background"
+    ]
+  },
+  "coco_015_181421": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "Three people in a boat with an umbrella in the rain",
+      "Three people on a canoe in the rain with an umbrella up.",
+      "three people in a small boat holding an umbrella",
+      "Three people sitting side by side in a canoe with tow paddling and the middle person holding up an umbrella.",
+      "Three people are in a small boat in a lake and one woman holds a red and yellow umbrella."
+    ]
+  },
+  "coco_016_122217": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "Two people skateboarding down a roadway in a downhill descent.",
+      "Two male skateboarders rolling down a paved slope.",
+      "Two longboarders coasting, crouched, across a downhill road",
+      "two people riding skate boards on a hilly road",
+      "Two people on skateboards riding down a slanted road."
+    ]
+  },
+  "coco_017_26690": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A man is high in the air as he skateboards on the ramp.",
+      "A man flying through the air while riding a skateboard.",
+      "A LARGE GROUP OF PEOPLE WATCH AS A SKATER DOES HIS TRICKS",
+      "A skateboarder doing a trick at a competition.",
+      "A person being photographed while on a skateboard."
+    ]
+  },
+  "coco_018_191471": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "The stop sign is visible for everyone to see.",
+      "A close up view of a stop sign in a neighborhood.",
+      "A Stop sign with rain drops on it near some buildings.",
+      "A red stop sign sitting on top of a metal pole.",
+      "there is a very close-up view of a stop sign"
+    ]
+  },
+  "coco_019_106266": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "Steak and crab cakes served with grilled peaches.",
+      "A plate that has been filled with meat and fruit",
+      "A plate of food has potatoes and fruit.",
+      "A plate of meat, vegetable and fruit is has been cooked on a grill.",
+      "A plate topped with potatoes pan cakes and other foods."
+    ]
+  },
+  "coco_020_119365": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A couple of people with a laptop at a table.",
+      "Student working on the computer while another student shows her a mobile phone.",
+      "Two girls at a desk playing with a laptop.",
+      "A couple of children sitting down next to a laptop computer.",
+      "A woman holds a phone next to the laptop a child is working on."
+    ]
+  },
+  "coco_021_86755": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A couple of people riding a pair of skis down a snow covered slope.",
+      "a couple of people skiing down a snowy slope",
+      "THERE ARE PEOPLE THAT ARE ON THE SNOW SLOPE SKIING",
+      "two snow skiers are coming down a hill",
+      "The cross country skiers are enjoying their run."
+    ]
+  },
+  "coco_022_39956": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A messy room with door and bed and chair.",
+      "A bedroom in an old house that is being renovated",
+      "View of a very messy bedroom with boxes and bags covering the floor.",
+      "a messy bed room a bed a chair and boxes",
+      "A messy bedroom has one red brick wall."
+    ]
+  },
+  "coco_023_213171": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "a boy dressed in a baseball uniform standing in a field.",
+      "A man standing in a dry baseball field.",
+      "A baseball player is posing on a baseball field.",
+      "a man in a baseball uniform standing with his mit on",
+      "A man in black shirt standing in field with baseball mitt."
+    ]
+  },
+  "coco_024_180296": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "a doll sitting on top of an open suitcase",
+      "Packing everything for a trip including a childs Barbie doll.",
+      "A doll in a open suitcase on the ground.",
+      "A girl doll sitting in a suit case with a bag.",
+      "Doll wearing hat laid up next to open luggage"
+    ]
+  },
+  "coco_025_152120": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A man in a jean jacket riding a motorcycle on a road.",
+      "a person riding a motorcycle around a curve in the road.",
+      "Motorcyclist on chromed motorcycle rounding a curve roadway.",
+      "A person riding a motorcycle down a road.",
+      "The man is riding his motorcycle around the bend."
+    ]
+  },
+  "coco_026_94185": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "a shop with a bunch of signs sitting out front",
+      "An enormous black teddy bear in front of a teddy bear shop.",
+      "The store front of a teddy bear shop",
+      "A teddy bear store is decorated with signs and bears.",
+      "A large teddy bear sits in front of the store."
+    ]
+  },
+  "coco_027_187990": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A boy is riding a skateboard on a ramp.",
+      "A boy skateboarding on a stake board ramp",
+      "A man who is skateboarding on a ramp.",
+      "A young boy riding a skate board inside a building.",
+      "A boy doing a trick on a skateboard on a ramp."
+    ]
+  },
+  "coco_028_129054": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A herd of zebra stand on a plain in the wild.",
+      "A group of zebras on a green plain",
+      "A herd of zebra are grazing in a grassy meadow.",
+      "A group of zebra stand in the plain.",
+      "A large group of zebras in a open field."
+    ]
+  },
+  "coco_029_104619": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "a baby giraffe walking away from the shady area",
+      "A small giraffe standing on top of a dirt field.",
+      "A small giraffe walking around in an exhibit.",
+      "a giraffe in its pen some dirt logs and a fence",
+      "a small giraffe walking on a dirt ground"
+    ]
+  },
+  "coco_030_231527": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "The oranges are picked to make fresh jams.",
+      "A table topped with a couple glasses of OJ and orange slices.",
+      "Oranges and two jars of an orange substance on a wooden table.",
+      "There are some oranges next to some jars",
+      "some cut up oranges and jars and a wooden knife"
+    ]
+  },
+  "coco_031_51326": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "Three decorated, carved jack-o-lanterns, one with pink flowers and a vase inside it",
+      "Three Jack-O-Laturns of various shapes, one of which has flowers in it.",
+      "A group of Halloween Jack o' lantern sitting on a floor with flowers and paper cut outs.",
+      "Pumpkins are made with different faces and one has flowers.",
+      "A bunch of pumpkins that have been carved with different faces in them."
+    ]
+  },
+  "coco_032_18575": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A burger sitting on a table, with another next to it.",
+      "Plates that have a burger, french fries, and condiments on them.",
+      "Two plates, one with a sandwich and fries, the other with just a sandwich and a pickle.",
+      "A place setting, including a burger, fries, a glass and condiments..",
+      "a table top with some food on top of it"
+    ]
+  },
+  "coco_033_131131": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A cat sitting in front of a large computer monitor.",
+      "A kitten is trying to interact with a kitten that is on television.",
+      "A cat curiously looks at a photo of a cat on a computer screen",
+      "A cat looking at another cat on the television.",
+      "A cat sitting in front of a monitor that is displaying a picture of another cat."
+    ]
+  },
+  "coco_034_203580": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A sidewalk with sandwich board, table and umbrella.",
+      "An umbrella is placed outside of a shop.",
+      "a bench outdoors with an open umbrella",
+      "A colorful umbrella sitting outside of a pink building.",
+      "The colorful umbrella sits in front of the lavender building."
+    ]
+  },
+  "coco_035_13201": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A young man with long hair, wearing all black, doing stunts on a skateboard.",
+      "The skate boarder is doing a jumping trick.",
+      "A skateboarder careening off concrete in a park",
+      "A man is grinding a ramp on a skateboard",
+      "A man is airborne on a skateboard pointing to the sky behind him."
+    ]
+  },
+  "coco_036_195754": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A living room with the tv on and a wheel on the wall.",
+      "A living room with furniture and a television.",
+      "A living room with comfortable furniture and large tv",
+      "A very big country style living room with a wagon wheel.",
+      "The spaceous living room has a large television and a fireplace."
+    ]
+  },
+  "coco_037_189310": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A living area with a red couch, mirror, window and painting.",
+      "a living room with a large door way and a chair",
+      "A pastel green room with pictures mounted on the wall and a red chair near a large window.",
+      "A chair by a window in a living room",
+      "A lime green room with older style furnishings and curtains."
+    ]
+  },
+  "coco_038_62808": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A young man is taking a picture of a large pizza.",
+      "Man photographing a fresh pizza his tired buddy just wants to eat",
+      "A table topped with a pizza surrounded by men.",
+      "A guy taking a picture of a very big pizza.",
+      "Two people sitting at a table with a pizza pie."
+    ]
+  },
+  "coco_039_149222": {
+    "source_dataset": "coco",
+    "evidence_type": "human_caption",
+    "texts": [
+      "The computer monitor has a framed picture near it.",
+      "A computer desktop with other office supplies and papers.",
+      "A desk with a pc, including keyboard and mouse",
+      "a keyboard and a monitor a mouse and a picture",
+      "A view of a desktop computer that is online."
+    ]
+  },
+  "flickr30k_000_8016751611.jpg": {
+    "source_dataset": "flickr30k",
+    "evidence_type": "human_caption",
+    "texts": [
+      "Five cyclists, all wearing the same uniforms, are riding one behind the other in a bicycle race.",
+      "A line of cyclists in identical clothing pedal on a curve in a race as spectators watch.",
+      "A line of bicyclists in a race rode past interested spectators a mere few feet away.",
+      "A team of cyclists rounds a bend while nearby spectators cheer and take photographs.",
+      "Four bicyclists in turquoise and striped tops are riding in a competition."
+    ]
+  },
+  "flickr30k_001_6978881720.jpg": {
+    "source_dataset": "flickr30k",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A man with a gray jacket on that has a red and black stripe on the sleeve at a shooting range with multiple targets.",
+      "A boy firing a gun inside a shooting range",
+      "A boy at a gun range aims and shoots.",
+      "A boy aiming his gun at a target.",
+      "One boy at the shooting range."
+    ]
+  },
+  "flickr30k_002_5498941021.jpg": {
+    "source_dataset": "flickr30k",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A man in a white hoodie is sitting on top of bamboo scaffolding near the roof of a building holding a spade.",
+      "A man on a scaffold in front of a house is smiling and posing for the photographer.",
+      "Under sunny skies, a worker helps in the framing of new building.",
+      "A construction worker prepping for roof work.",
+      "A smiling man is holding a tool."
+    ]
+  },
+  "flickr30k_003_6563291133.jpg": {
+    "source_dataset": "flickr30k",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A man and woman, dressed in white, embrace each other while their actions go unnoticed to the other people in the background.",
+      "An older man is hugging a younger woman in a dark room with people in the background.",
+      "An old man with glasses hugs a young woman at a gathering of quite a few people.",
+      "A man and a woman in white shirts are hugging each other.",
+      "The young lady is giving the old man a hug."
+    ]
+  },
+  "flickr30k_004_2169788484.jpg": {
+    "source_dataset": "flickr30k",
+    "evidence_type": "human_caption",
+    "texts": [
+      "Two people are seated in striped outdoor chairs which are placed in a body of water and one man is holding a large fishing pole.",
+      "Two people are sitting fishing on striped beach chairs in a body of water.",
+      "Two men sit in beach chairs in the shallows as one goes fishing.",
+      "Two men are sitting in chairs in the water fishing.",
+      "Men sitting in chairs in shallow water fishing."
+    ]
+  },
+  "flickr30k_005_441212506.jpg": {
+    "source_dataset": "flickr30k",
+    "evidence_type": "human_caption",
+    "texts": [
+      "Three dogs running in grass, one carrying a tennis ball in mouth.",
+      "The black dog runs with a ball with two smaller dogs behind it.",
+      "Three dogs playing in a field, one with a ball in its mouth.",
+      "Two small dogs follow a larger dog with a tennis ball",
+      "Three dogs race towards the viewer over a lawn."
+    ]
+  },
+  "flickr30k_006_54817316.jpg": {
+    "source_dataset": "flickr30k",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A young blond girl sleeps curled up on a brown couch with her head on large red pillow.",
+      "A young girl naps on a giant pillow on the couch, cuddled up with her favorite blanket.",
+      "A little girl in a sweater is laying down on a couch sleeping.",
+      "A blond child sleeping by the couch.",
+      "A blond girl sleeps on a brown couch."
+    ]
+  },
+  "flickr30k_007_2773744784.jpg": {
+    "source_dataset": "flickr30k",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A man with glasses wearing a tuxedo and corsage stands near a man in a suit at a formal event.",
+      "A man in a tux and a man in a shirt and tie talk outside.",
+      "Two men are having a discussion after a wedding.",
+      "Two well-dressed men chat.",
+      "A man on his wedding day."
+    ]
+  },
+  "flickr30k_008_2289762817.jpg": {
+    "source_dataset": "flickr30k",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A man in a red shirt is smiling with food in front of him while seated at a table on an outside deck.",
+      "A man sits in an outdoor cafe finishing a meal.",
+      "A man in a red shirt is about to eat a taco.",
+      "A man eating at an outdoor restaurant",
+      "A man in a red shirt is eating."
+    ]
+  },
+  "flickr30k_009_4950715878.jpg": {
+    "source_dataset": "flickr30k",
+    "evidence_type": "human_caption",
+    "texts": [
+      "Four people walking beside each other down a street, one of the men is turned around looking toward the camera.",
+      "A man in a black t-shirt and jeans in standing on the sidewalk looking at the camera as people walk by.",
+      "A man in a black shirt and jeans standing on the sidewalk looking at the camera.",
+      "Three people walk away from the camera, and a man in a black shirt looks back.",
+      "A man turning to have his picture taken, as his 3 friends continue walking away"
+    ]
+  },
+  "flickr30k_010_449236667.jpg": {
+    "source_dataset": "flickr30k",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A small child dressed in a pink jacket running down a sandy beach toward the ocean.",
+      "A little girl wearing pink is running along a beach towards the water.",
+      "A young girl in a pink shirt is on a beach running toward the ocean.",
+      "A young girl fully dresses running on the beach towards the water.",
+      "A young girl is running across the beach to get to the water."
+    ]
+  },
+  "flickr30k_011_77587237.jpg": {
+    "source_dataset": "flickr30k",
+    "evidence_type": "human_caption",
+    "texts": [
+      "Two children walk over a stone bridge in the country to meet their parent.",
+      "Two children in warm jackets stand on a stone bridge over a small stream.",
+      "Two children in a meadow standing on a little rock bridge over a creek.",
+      "Two children cross a small brook using a stone bridge.",
+      "Kids playing on a rock looking at mud."
+    ]
+  },
+  "flickr30k_012_4256162530.jpg": {
+    "source_dataset": "flickr30k",
+    "evidence_type": "human_caption",
+    "texts": [
+      "Two women in shorts are running on the beach next to the water.",
+      "Two girls in shorts and sweaters are running on the beach.",
+      "Two women in shorts run down a beach along the water.",
+      "Two people in shorts are running on the beach.",
+      "Two girls running along the shore."
+    ]
+  },
+  "flickr30k_013_86350713.jpg": {
+    "source_dataset": "flickr30k",
+    "evidence_type": "human_caption",
+    "texts": [
+      "There is lady with the white apron has an utensil standing over a wok, a man in blue shorts and blue shirt sitting down, a person in a pink shirt and others are in the background all in one place.",
+      "A lady attired in an apron stands over a kettle, preparing food, while patrons sit, chat, and dine in the background.",
+      "Woman with white apron cooks food, large group of people sitting at tables behind her.",
+      "A hispanic woman is using a outdoors wok to cook.",
+      "An Asian woman is cooking in an outdoor kitchen."
+    ]
+  },
+  "flickr30k_014_2867026654.jpg": {
+    "source_dataset": "flickr30k",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A brown dog waits for the Frisbee to come down before catching it.",
+      "Dog standing in grass playing with green flying disc",
+      "A brown dog about to catch a green Frisbee.",
+      "A dog gets ready to catch a Frisbee.",
+      "A dog catching a Frisbee."
+    ]
+  },
+  "flickr30k_015_3996949550.jpg": {
+    "source_dataset": "flickr30k",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A woman with long hair is meditating on a beach.",
+      "There's a young lady in the beach doing yoga.",
+      "A young lady doing yoga on the beach.",
+      "A woman is doing yoga at the beach.",
+      "Woman doing yoga on a beach."
+    ]
+  },
+  "flickr30k_016_35477421.jpg": {
+    "source_dataset": "flickr30k",
+    "evidence_type": "human_caption",
+    "texts": [
+      "Men and women sitting and walking around picnic tables and having food.",
+      "A group of people sitting at a picnic table eating.",
+      "Multiple people in a park eating at a picnic table",
+      "People enjoying cookout food in a public park.",
+      "Several people are eating lots of food."
+    ]
+  },
+  "flickr30k_017_2837640996.jpg": {
+    "source_dataset": "flickr30k",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A man wearing a green t-shirt sits with his legs on a ledge and talks on the phone.",
+      "The man in the green t-shirt has his feet up whilst talking on a cellphone.",
+      "Seated man with red hat and green shirt is talking on the phone.",
+      "A man talks on the phone with his feet up.",
+      "A man with his feet up using a telephone."
+    ]
+  },
+  "flickr30k_018_14133592.jpg": {
+    "source_dataset": "flickr30k",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A young man wearing blue jeans and a t-shirt sits in the grass, with a ball in the air.",
+      "A man in a red shirt is sitting on the grass, and a ball is flying towards him.",
+      "A man in a pink shirt is sitting in the grass and a ball is in the air.",
+      "A man is laying down in the grass at a beautiful park.",
+      "A man sitting in the grass as a ball flies by."
+    ]
+  },
+  "flickr30k_019_1463072715.jpg": {
+    "source_dataset": "flickr30k",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A young boy is looking at a checkers board with one fist leaning against his head as a partially visible adult sits across the table from him, in a room full of people sitting in chairs around tables.",
+      "A boy is playing checkers with an adult shown off-screen while a girl looks on.",
+      "Children are contemplating their next move in a game of checkers.",
+      "The children are playing a game of checkers.",
+      "Children playing checkers."
+    ]
+  },
+  "flickr30k_020_5238681042.jpg": {
+    "source_dataset": "flickr30k",
+    "evidence_type": "human_caption",
+    "texts": [
+      "Two workers wearing bright protective overcoats, shovel snow out of the way of passing residents.",
+      "In a outdoor market two men shovel snow and slush out of the path.",
+      "Two workers and clearing a busy street of snow.",
+      "Men shoveling snow on a sidewalk in a city.",
+      "Workers are removing ice from a walkway."
+    ]
+  },
+  "flickr30k_021_3391716619.jpg": {
+    "source_dataset": "flickr30k",
+    "evidence_type": "human_caption",
+    "texts": [
+      "An apparently homeless black man with mismatched shoes, two pairs of pants, and a heavy jacket tries to warm his hands while sitting on a door step.",
+      "A crackhead is pretending to keep his hands warm but actually he is smoking crack.",
+      "An homeless man is rubbing his hands together trying to keep warm.",
+      "A man with mismatched shoes sits in front of an entrance.",
+      "He is smoking looking at the person."
+    ]
+  },
+  "flickr30k_022_1681253990.jpg": {
+    "source_dataset": "flickr30k",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A girl is outside painting a picture of a lady on the side of the wall using chalk",
+      "A woman drawing a portrait on a white wall with trees in the background.",
+      "A woman working on a painting of a young woman on a wall with tan skin.",
+      "A young female artists paints an image of a woman on a wall.",
+      "A woman is completing a picture of a young woman."
+    ]
+  },
+  "flickr30k_023_4450153946.jpg": {
+    "source_dataset": "flickr30k",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A young man wearing a blue, yellow, and white striped polo plays rugby on a green grass field.",
+      "A young man in a striped shirt plays rugby.",
+      "A guy playing with the ball on the field.",
+      "A young man about to throw a football.",
+      "A brunette man playing rugby."
+    ]
+  },
+  "flickr30k_024_4885361477.jpg": {
+    "source_dataset": "flickr30k",
+    "evidence_type": "human_caption",
+    "texts": [
+      "Two young men walk toward the camera, with the redheaded man on the left turning his head to look back at three women in the background who are walking away in the other direction.",
+      "A young man walking with another young man glances back at three girls they just passed",
+      "Two men walking, one of which is looking back and the other looking directly ahead.",
+      "A young man wearing a blue jacket is turning his head.",
+      "Two young people walk down a sidewalk in jackets."
+    ]
+  },
+  "flickr30k_025_101362133.jpg": {
+    "source_dataset": "flickr30k",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A young female student performing a downward kick to break a board held by her Karate instructor.",
+      "Girl about to kick a piece of wood in half while karate instructor holds it",
+      "A girl kicking a stick that a man is holding in tae kwon do class.",
+      "A girl in karate uniform breaking a stick with a front kick.",
+      "A girl breaking boards by using karate."
+    ]
+  },
+  "flickr30k_026_4808278005.jpg": {
+    "source_dataset": "flickr30k",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A bunch of people walking inside a shopping center.",
+      "Busy Asian mall with paper lanterns and shoppers.",
+      "People are walking through a shopping center.",
+      "People walking through the mall.",
+      "People walking around in a mall."
+    ]
+  },
+  "flickr30k_027_1043910339.jpg": {
+    "source_dataset": "flickr30k",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A baseball player in red leaps into the air to avoid a player in blue, who is shortly behind him as he catches the ball, while other blue team members look on in the background.",
+      "A boy in a red uniform is attempting to avoid getting out at home plate, while the catcher in the blue uniform is attempting to catch him.",
+      "A baseball player coming into home plate with knee held high and the catcher right in front of him waiting for the ball.",
+      "A baseball player attempting to score a run before the catcher tags the player out.",
+      "A baseball catcher trying to tag a base runner in a baseball game."
+    ]
+  },
+  "flickr30k_028_6337111139.jpg": {
+    "source_dataset": "flickr30k",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A group of men and women dressed is formal black dresses and suits holding their music books and singing.",
+      "This band is getting ready to perform in front of an audience at church.",
+      "A Choir wearing all black performing on a stage.",
+      "A group of young adults singing in a choir.",
+      "A choir of youths are singing."
+    ]
+  },
+  "flickr30k_029_4464247181.jpg": {
+    "source_dataset": "flickr30k",
+    "evidence_type": "human_caption",
+    "texts": [
+      "A woman sitting on a bench next to someone wearing a hat and sitting in a wheelchair.",
+      "An elderly person in a wheelchair next to a girl sitting on a bench.",
+      "A woman is sitting on a bench next to a person in a wheelchair.",
+      "A woman puts her arm on a person sitting in a wheelchair.",
+      "Lady out with a elder person in wheelchair, in the sun."
+    ]
+  }
+}

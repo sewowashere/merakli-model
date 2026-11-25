@@ -1,0 +1,10 @@
+activation: 
+
+/home/sevval-d/venvs/vqg/bin/activate
+
+
+run: 
+
+python3 flickr_lokal_indir.py --csv-klasoru ~/İndirilenler/Visual_Question_Generation_dataset_1.0 --cikti vqg_flickr --wiki-haric --aralik 2 --sigorta 1
+
+

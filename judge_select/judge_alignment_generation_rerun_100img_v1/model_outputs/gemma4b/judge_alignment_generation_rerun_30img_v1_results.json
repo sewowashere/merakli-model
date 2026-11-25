@@ -1,0 +1,595 @@
+{
+  "meta": {
+    "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+    "prompt_key": "judge_aligned_curiosity_v1",
+    "prompt_sha": "ed5bc0df8928",
+    "num_questions": 3,
+    "language": "Türkçe",
+    "temperature": 0.7,
+    "benchmark_manifest_sha": "cdfebc99f6706d72",
+    "rerun_manifest_sha": "c081c70c08122c7f",
+    "rerun_image_count": 30,
+    "rerun_targets": {
+      "coco": 10,
+      "flickr30k": 10,
+      "ade20k": 10
+    },
+    "model_key": "gemma4b",
+    "model_label": "Gemma-3-4B-IT",
+    "model_id": "google/gemma-3-4b-it",
+    "tier": "small",
+    "created_utc": "2026-10-20T11:58:55.641781+00:00"
+  },
+  "samples": {
+    "coco_000_17959": {
+      "sample_id": "coco_000_17959",
+      "questions": [
+        "Bu kitesurfçinin bu anı yakalamadan önce ne düşündüğünü tahmin edebilir misiniz?",
+        "Kültür festivali için bu kitesurfçinin neden böyle bir kostüm seçtiğini merak ediyor musunuz?",
+        "Bu festivalde bu kadar kalabalık olmasının nedenleri neler olabilir?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu kitesurfçinin bu anı yakalamadan önce ne düşündüğünü tahmin edebilir misiniz?\",\n    \"Kültür festivali için bu kitesurfçinin neden böyle bir kostüm seçtiğini merak ediyor musunuz?\",\n    \"Bu festivalde bu kadar kalabalık olmasının nedenleri neler olabilir?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/coco/coco_000_17959.jpg",
+      "source_dataset": "coco",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:59:07.831213+00:00"
+    },
+    "coco_001_179112": {
+      "sample_id": "coco_001_179112",
+      "questions": [
+        "Kızın bu anı neden paylaştığına dair düşünceleri nelerdir?",
+        "Kızın bu fotoğrafa çekilmesinde rol oynayan duygusal veya zihinsel durumlar nelerdir?",
+        "Kızın üzerindeki dövmelerin anlamı veya kişisel hikayesi ne olabilir?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Kızın bu anı neden paylaştığına dair düşünceleri nelerdir?\",\n    \"Kızın bu fotoğrafa çekilmesinde rol oynayan duygusal veya zihinsel durumlar nelerdir?\",\n    \"Kızın üzerindeki dövmelerin anlamı veya kişisel hikayesi ne olabilir?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/coco/coco_001_179112.jpg",
+      "source_dataset": "coco",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:59:20.019234+00:00"
+    },
+    "coco_002_154087": {
+      "sample_id": "coco_002_154087",
+      "questions": [
+        "Bu pozisyonda olmalarının ardındaki amaç veya plan ne olabilir?",
+        "Burada toplanan kişiler, bu aktiviteyi neden gerçekleştirmeye karar verdiler?",
+        "Bu dağların ve ülkenin genel olarak insanlara ne ifade ettiğini düşünürsek, bu grup için ne anlama geliyor olabilir?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu pozisyonda olmalarının ardındaki amaç veya plan ne olabilir?\",\n    \"Burada toplanan kişiler, bu aktiviteyi neden gerçekleştirmeye karar verdiler?\",\n    \"Bu dağların ve ülkenin genel olarak insanlara ne ifade ettiğini düşünürsek, bu grup için ne anlama geliyor olabilir?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/coco/coco_002_154087.jpg",
+      "source_dataset": "coco",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:59:32.298051+00:00"
+    },
+    "coco_003_103585": {
+      "sample_id": "coco_003_103585",
+      "questions": [
+        "Bu banyoya gelenlerin özel hayatı nasıl korunuyor?",
+        "Bu banyoya sahip kişi, bu tarz bir dekorasyona ne gibi nedenlerle karar vermiş olabilir?",
+        "Bu banyoda kullanılan malzemeler, bu alandaki atmosferi nasıl etkiliyor?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu banyoya gelenlerin özel hayatı nasıl korunuyor?\",\n    \"Bu banyoya sahip kişi, bu tarz bir dekorasyona ne gibi nedenlerle karar vermiş olabilir?\",\n    \"Bu banyoda kullanılan malzemeler, bu alandaki atmosferi nasıl etkiliyor?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/coco/coco_003_103585.jpg",
+      "source_dataset": "coco",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:59:43.413402+00:00"
+    },
+    "coco_004_101780": {
+      "sample_id": "coco_004_101780",
+      "questions": [
+        "Bu zürafaların burada, diğer zürafalarla ilişkileri nelerdir?",
+        "Burada barınakların yapımında hangi malzemeler kullanılmıştır ve bunların seçimi neyi amaçlamaktadır?",
+        "Zürafaların bu ortamda yaşadığı, onların doğal yaşam alanlarından nasıl farklıdır ve bu farklılıklar yaşamlarını nasıl etkiler?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu zürafaların burada, diğer zürafalarla ilişkileri nelerdir?\",\n    \"Burada barınakların yapımında hangi malzemeler kullanılmıştır ve bunların seçimi neyi amaçlamaktadır?\",\n    \"Zürafaların bu ortamda yaşadığı, onların doğal yaşam alanlarından nasıl farklıdır ve bu farklılıklar yaşamlarını nasıl etkiler?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/coco/coco_004_101780.jpg",
+      "source_dataset": "coco",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:59:56.352636+00:00"
+    },
+    "coco_005_195842": {
+      "sample_id": "coco_005_195842",
+      "questions": [
+        "Bu kişilerle ilgili daha önce ne gibi deneyimleri olmuştur?",
+        "Bu televizyonun sahibi kimdir ve bu evin diğer sakinleri kimlerdir?",
+        "Bu evin içindekiler, bu aile için neyi ifade ediyor olabilir?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu kişilerle ilgili daha önce ne gibi deneyimleri olmuştur?\",\n    \"Bu televizyonun sahibi kimdir ve bu evin diğer sakinleri kimlerdir?\",\n    \"Bu evin içindekiler, bu aile için neyi ifade ediyor olabilir?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/coco/coco_005_195842.jpg",
+      "source_dataset": "coco",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T12:00:06.647290+00:00"
+    },
+    "coco_006_17207": {
+      "sample_id": "coco_006_17207",
+      "questions": [
+        "Bu otobüs hattı, yolcuların bu güzergah boyunca ne gibi deneyimler yaşamasına neden oluyor?",
+        "Bu otobüs yolcuları için hangi özel hizmetler veya düzenlemeler sunuyor?",
+        "Bu otobüs hattında yolcuların hayatını etkileyen, yolculuk öncesi veya sonrası planlama stratejileri nelerdir?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu otobüs hattı, yolcuların bu güzergah boyunca ne gibi deneyimler yaşamasına neden oluyor?\",\n    \"Bu otobüs yolcuları için hangi özel hizmetler veya düzenlemeler sunuyor?\",\n    \"Bu otobüs hattında yolcuların hayatını etkileyen, yolculuk öncesi veya sonrası planlama stratejileri nelerdir?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/coco/coco_006_17207.jpg",
+      "source_dataset": "coco",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T12:00:19.945862+00:00"
+    },
+    "coco_007_163117": {
+      "sample_id": "coco_007_163117",
+      "questions": [
+        "Bu insanların burada bir araya gelme nedenleri neler olabilir?",
+        "Bu kites (serin) uçuşu sırasında insanların hissettikleri duygular nelerdir?",
+        "Bu fotoğrafın çekildiği zamanlar ne gibi hava koşullarıydı?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu insanların burada bir araya gelme nedenleri neler olabilir?\",\n    \"Bu kites (serin) uçuşu sırasında insanların hissettikleri duygular nelerdir?\",\n    \"Bu fotoğrafın çekildiği zamanlar ne gibi hava koşullarıydı?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/coco/coco_007_163117.jpg",
+      "source_dataset": "coco",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T12:00:30.328571+00:00"
+    },
+    "coco_008_45472": {
+      "sample_id": "coco_008_45472",
+      "questions": [
+        "Bu ritüelin hangi özel anlamı veya amacı olabilir?",
+        "Bu sembollerin, bu özel gün veya döneme özel olarak seçilmesi ne ifade ediyor?",
+        "Bu kutsal alanda, bu özel günlerde kimler toplu olarak bir araya gelir ve ne gibi aktiviteler gerçekleştirirler?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu ritüelin hangi özel anlamı veya amacı olabilir?\",\n    \"Bu sembollerin, bu özel gün veya döneme özel olarak seçilmesi ne ifade ediyor?\",\n    \"Bu kutsal alanda, bu özel günlerde kimler toplu olarak bir araya gelir ve ne gibi aktiviteler gerçekleştirirler?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/coco/coco_008_45472.jpg",
+      "source_dataset": "coco",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T12:00:42.016822+00:00"
+    },
+    "coco_009_18837": {
+      "sample_id": "coco_009_18837",
+      "questions": [
+        "Bu araç ne amaçla kullanılıyor ve kimler tarafından yönetiliyor?",
+        "Bu çalışanların görev tanımları nelerdir ve bu işin onlar için önemi nedir?",
+        "Bu araç ve bu altyapı, ne zaman ve neden buraya kurulmuş olabilir?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu araç ne amaçla kullanılıyor ve kimler tarafından yönetiliyor?\",\n    \"Bu çalışanların görev tanımları nelerdir ve bu işin onlar için önemi nedir?\",\n    \"Bu araç ve bu altyapı, ne zaman ve neden buraya kurulmuş olabilir?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/coco/coco_009_18837.jpg",
+      "source_dataset": "coco",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T12:00:53.024488+00:00"
+    },
+    "flickr30k_000_8016751611.jpg": {
+      "sample_id": "flickr30k_000_8016751611.jpg",
+      "questions": [
+        "Bu bisikletlilerin, yarış öncesi ne gibi hazırlıklar yaptığını düşünür müsünüz?",
+        "Bu grubun bu rotayı seçme nedenleri nelerdir? Onlar için bu yolun önemi ne?",
+        "Bu yarışmanın, bu takım için ne gibi stratejik önemi vardır?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu bisikletlilerin, yarış öncesi ne gibi hazırlıklar yaptığını düşünür müsünüz?\",\n    \"Bu grubun bu rotayı seçme nedenleri nelerdir? Onlar için bu yolun önemi ne?\",\n    \"Bu yarışmanın, bu takım için ne gibi stratejik önemi vardır?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_000_8016751611.jpg.jpg",
+      "source_dataset": "flickr30k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T12:01:04.810764+00:00"
+    },
+    "flickr30k_001_6978881720.jpg": {
+      "sample_id": "flickr30k_001_6978881720.jpg",
+      "questions": [
+        "Bu kişi, silahı ne amaçla kullanıyor olabilir?",
+        "Bu atış poligonunda daha önce başka kişiler de bulunmuş mudur?",
+        "Bu kişinin bu alanda başka bir şey yapma niyeti var mıdır?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu kişi, silahı ne amaçla kullanıyor olabilir?\",\n    \"Bu atış poligonunda daha önce başka kişiler de bulunmuş mudur?\",\n    \"Bu kişinin bu alanda başka bir şey yapma niyeti var mıdır?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_001_6978881720.jpg.jpg",
+      "source_dataset": "flickr30k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T12:01:14.996183+00:00"
+    },
+    "flickr30k_002_5498941021.jpg": {
+      "sample_id": "flickr30k_002_5498941021.jpg",
+      "questions": [
+        "Bu yapının inşaatında kimler görev alıyor olabilir?",
+        "Bu duvar örücü, daha önce başka projelerde de çalışıyor olabilir mi?",
+        "Bu yapının ne zaman tamamlanması planlanıyor?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu yapının inşaatında kimler görev alıyor olabilir?\",\n    \"Bu duvar örücü, daha önce başka projelerde de çalışıyor olabilir mi?\",\n    \"Bu yapının ne zaman tamamlanması planlanıyor?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_002_5498941021.jpg.jpg",
+      "source_dataset": "flickr30k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T12:01:24.991229+00:00"
+    },
+    "flickr30k_003_6563291133.jpg": {
+      "sample_id": "flickr30k_003_6563291133.jpg",
+      "questions": [
+        "Bu kişiler ne üzerine yoğunlaşıyor olabilir?",
+        "Onların bu anı yaşamasının sebebi neydi?",
+        "Bu olaydan önce neler konuşuyor olabilirler?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu kişiler ne üzerine yoğunlaşıyor olabilir?\",\n    \"Onların bu anı yaşamasının sebebi neydi?\",\n    \"Bu olaydan önce neler konuşuyor olabilirler?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_003_6563291133.jpg.jpg",
+      "source_dataset": "flickr30k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T12:01:33.836597+00:00"
+    },
+    "flickr30k_004_2169788484.jpg": {
+      "sample_id": "flickr30k_004_2169788484.jpg",
+      "questions": [
+        "Bu kişiler buraya ne için geldiler?",
+        "Balık tutma deneyimiyle ilişkili olarak bu insanların daha önce neler yaşadıklarına dair bir tahmin yapabilir miyiz?",
+        "Bu kişiler, bu aktiviteye katılırken ne gibi duygusal durumlar yaşıyor olabilirler?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu kişiler buraya ne için geldiler?\",\n    \"Balık tutma deneyimiyle ilişkili olarak bu insanların daha önce neler yaşadıklarına dair bir tahmin yapabilir miyiz?\",\n    \"Bu kişiler, bu aktiviteye katılırken ne gibi duygusal durumlar yaşıyor olabilirler?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_004_2169788484.jpg.jpg",
+      "source_dataset": "flickr30k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T12:01:45.238265+00:00"
+    },
+    "flickr30k_005_441212506.jpg": {
+      "sample_id": "flickr30k_005_441212506.jpg",
+      "questions": [
+        "Bu köpeklerin arkadaşlık ilişkisi neye dayanıyor olabilir?",
+        "Sahilde bu kadar fazla köpek neden bulunuyor olabilir?",
+        "Köpeklerin oyun oynarken ne gibi duygusal ihtiyaçları karşılandığını düşünürler?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu köpeklerin arkadaşlık ilişkisi neye dayanıyor olabilir?\",\n    \"Sahilde bu kadar fazla köpek neden bulunuyor olabilir?\",\n    \"Köpeklerin oyun oynarken ne gibi duygusal ihtiyaçları karşılandığını düşünürler?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_005_441212506.jpg.jpg",
+      "source_dataset": "flickr30k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T12:01:55.305169+00:00"
+    },
+    "flickr30k_006_54817316.jpg": {
+      "sample_id": "flickr30k_006_54817316.jpg",
+      "questions": [
+        "Bu çocuğun bu anı niçin yaşıyor olabilir?",
+        "Bu çocuğun hayatında bu anı tetikleyen bir şey var mı?",
+        "Bu çocuğun daha önce yaşadığı deneyimler bu anı nasıl etkiliyor?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu çocuğun bu anı niçin yaşıyor olabilir?\",\n    \"Bu çocuğun hayatında bu anı tetikleyen bir şey var mı?\",\n    \"Bu çocuğun daha önce yaşadığı deneyimler bu anı nasıl etkiliyor?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_006_54817316.jpg.jpg",
+      "source_dataset": "flickr30k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T12:02:05.639449+00:00"
+    },
+    "flickr30k_007_2773744784.jpg": {
+      "sample_id": "flickr30k_007_2773744784.jpg",
+      "questions": [
+        "Bu düğün töreninde, bu erkekler ne konuşuyor olabilirler?",
+        "Bu adamın yüzündeki gülümsemenin ardındaki duygu nedir ve neden böyle hissediyor olabilir?",
+        "Bu adamın elindeki zarfın içeriği ne olabilir ve bu önemli mi?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu düğün töreninde, bu erkekler ne konuşuyor olabilirler?\",\n    \"Bu adamın yüzündeki gülümsemenin ardındaki duygu nedir ve neden böyle hissediyor olabilir?\",\n    \"Bu adamın elindeki zarfın içeriği ne olabilir ve bu önemli mi?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_007_2773744784.jpg.jpg",
+      "source_dataset": "flickr30k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T12:02:17.023625+00:00"
+    },
+    "flickr30k_008_2289762817.jpg": {
+      "sample_id": "flickr30k_008_2289762817.jpg",
+      "questions": [
+        "Bu kafede etrafındaki insanlarla ne gibi ilişkileri var?",
+        "Bu kişi, bu yemeği neden bu ortamda tercih ettiğini düşünüyor olabilir mi?",
+        "Bu ortam, bu kişi için ne ifade ediyor olabilir?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu kafede etrafındaki insanlarla ne gibi ilişkileri var?\",\n    \"Bu kişi, bu yemeği neden bu ortamda tercih ettiğini düşünüyor olabilir mi?\",\n    \"Bu ortam, bu kişi için ne ifade ediyor olabilir?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_008_2289762817.jpg.jpg",
+      "source_dataset": "flickr30k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T12:02:27.305466+00:00"
+    },
+    "flickr30k_009_4950715878.jpg": {
+      "sample_id": "flickr30k_009_4950715878.jpg",
+      "questions": [
+        "Bu insanların hayatlarında ne tür ilişkiler ve bağlamlar var?",
+        "Bu kişilerin buradaki yolculükleri öncesinde ne yaptıkları veya ne planladıkları hakkında ne tahmin edebiliriz?",
+        "Burada, bu insanların karşılaştığı olası sorunlar veya zorluklar nelerdir?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu insanların hayatlarında ne tür ilişkiler ve bağlamlar var?\",\n    \"Bu kişilerin buradaki yolculükleri öncesinde ne yaptıkları veya ne planladıkları hakkında ne tahmin edebiliriz?\",\n    \"Burada, bu insanların karşılaştığı olası sorunlar veya zorluklar nelerdir?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_009_4950715878.jpg.jpg",
+      "source_dataset": "flickr30k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T12:02:39.230358+00:00"
+    },
+    "ade20k_000_ADE_val_00000784.jpg": {
+      "sample_id": "ade20k_000_ADE_val_00000784.jpg",
+      "questions": [
+        "Bu caddede yaşayanların hayatları nasıl bir şeydir?",
+        "Bu kişiler burada neyle uğraşıyor olabilir?",
+        "Bu binanın arkasında ne gibi tarihi veya kültürel değerler olabilir?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu caddede yaşayanların hayatları nasıl bir şeydir?\",\n    \"Bu kişiler burada neyle uğraşıyor olabilir?\",\n    \"Bu binanın arkasında ne gibi tarihi veya kültürel değerler olabilir?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_000_ADE_val_00000784.jpg.jpg",
+      "source_dataset": "ade20k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T12:02:49.083766+00:00"
+    },
+    "ade20k_001_ADE_val_00001151.jpg": {
+      "sample_id": "ade20k_001_ADE_val_00001151.jpg",
+      "questions": [
+        "Bu odanın geçmişte ne gibi aktiviteler için kullanıldığı olabilir?",
+        "Oda sakinleri bu alanla ilgili ne gibi planlar yapıyor olabilir?",
+        "Odanın genel atmosferi ve tarzı bu eşyaların seçimiyle nasıl bağlantılıdır?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu odanın geçmişte ne gibi aktiviteler için kullanıldığı olabilir?\",\n    \"Oda sakinleri bu alanla ilgili ne gibi planlar yapıyor olabilir?\",\n    \"Odanın genel atmosferi ve tarzı bu eşyaların seçimiyle nasıl bağlantılıdır?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_001_ADE_val_00001151.jpg.jpg",
+      "source_dataset": "ade20k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T12:02:59.979867+00:00"
+    },
+    "ade20k_002_ADE_val_00000675.jpg": {
+      "sample_id": "ade20k_002_ADE_val_00000675.jpg",
+      "questions": [
+        "Bu yerleşim bölgesi, bu insanların yaşam tarzlarını nasıl etkiliyor olabilir?",
+        "Bu manzaranın oluşumunda etkili olan doğal olaylar nelerdir?",
+        "Burada yaşayan insanların geçmişte yaptıkları işler nelerdir?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu yerleşim bölgesi, bu insanların yaşam tarzlarını nasıl etkiliyor olabilir?\",\n    \"Bu manzaranın oluşumunda etkili olan doğal olaylar nelerdir?\",\n    \"Burada yaşayan insanların geçmişte yaptıkları işler nelerdir?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_002_ADE_val_00000675.jpg.jpg",
+      "source_dataset": "ade20k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T12:03:10.496451+00:00"
+    },
+    "ade20k_003_ADE_val_00000556.jpg": {
+      "sample_id": "ade20k_003_ADE_val_00000556.jpg",
+      "questions": [
+        "Bu yolun başlangıç noktasında ne tür bir yapı veya etkinlik bulunuyormuş olabilir?",
+        "Bu adam yol boyunca ne amaçla yürüyormuş olabilir?",
+        "Bu manzaraya daha önce bu adamla birlikte kimler gelmiş olabilir?"
+      ],
+      "raw_outputs": [
+        "```json\n{\"questions\": [\"Bu yolun başlangıç noktasında ne tür bir yapı veya etkinlik bulunuyormuş olabilir?\", \"Bu adam yol boyunca ne amaçla yürüyormuş olabilir?\", \"Bu manzaraya daha önce bu adamla birlikte kimler gelmiş olabilir?\"]}\n```"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_003_ADE_val_00000556.jpg.jpg",
+      "source_dataset": "ade20k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T12:03:19.804839+00:00"
+    },
+    "ade20k_004_ADE_val_00000374.jpg": {
+      "sample_id": "ade20k_004_ADE_val_00000374.jpg",
+      "questions": [
+        "Bu salon genellikle kimler tarafından kullanılıyor?",
+        "Odaya bakan bu insanlar neye ilgi duyuyor olabilir?",
+        "Bununla ilgili daha önceden ne yapıldı veya yapılacak?"
+      ],
+      "raw_outputs": [
+        "```json\n{\"questions\": [\"Bu salon genellikle kimler tarafından kullanılıyor?\", \"Odaya bakan bu insanlar neye ilgi duyuyor olabilir?\", \"Bununla ilgili daha önceden ne yapıldı veya yapılacak?\"]}\n```"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_004_ADE_val_00000374.jpg.jpg",
+      "source_dataset": "ade20k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T12:03:27.714222+00:00"
+    },
+    "ade20k_005_ADE_val_00001096.jpg": {
+      "sample_id": "ade20k_005_ADE_val_00001096.jpg",
+      "questions": [
+        "Bu odanın dekorasyon tarzı neyi yansıtır?",
+        "Bu banyoya gelen kişinin ruh hali nasıl olabilir?",
+        "Bu banyoda bulunan eşyalar hangi amaçla kullanılıyor olabilir?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu odanın dekorasyon tarzı neyi yansıtır?\",\n    \"Bu banyoya gelen kişinin ruh hali nasıl olabilir?\",\n    \"Bu banyoda bulunan eşyalar hangi amaçla kullanılıyor olabilir?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_005_ADE_val_00001096.jpg.jpg",
+      "source_dataset": "ade20k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T12:03:37.422026+00:00"
+    },
+    "ade20k_006_ADE_val_00000194.jpg": {
+      "sample_id": "ade20k_006_ADE_val_00000194.jpg",
+      "questions": [
+        "Bu ormanın etrafındaki diğer alanlar nasıl bir bitki örtüsüne sahip?",
+        "Burada bulunan insanlar bu ormanı neden ziyaret ediyor?",
+        "Bu ormanın tarih boyunca bu kadar gelişip büyümesini sağlayan doğal faktörler nelerdir?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu ormanın etrafındaki diğer alanlar nasıl bir bitki örtüsüne sahip?\",\n    \"Burada bulunan insanlar bu ormanı neden ziyaret ediyor?\",\n    \"Bu ormanın tarih boyunca bu kadar gelişip büyümesini sağlayan doğal faktörler nelerdir?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_006_ADE_val_00000194.jpg.jpg",
+      "source_dataset": "ade20k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T12:03:48.152592+00:00"
+    },
+    "ade20k_007_ADE_val_00001126.jpg": {
+      "sample_id": "ade20k_007_ADE_val_00001126.jpg",
+      "questions": [
+        "Bu görkemli manzaranın ortaya çıkmasına yol açan tarihsel olaylar nelerdi?",
+        "Eşyaların ve mobilyaların bu binanın tasarımında ne gibi bir önemi vardı?",
+        "Bu odanın sakinlerinin günlük yaşamlarında bu manzaraya ne kadar yer verilmiş olabilir?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu görkemli manzaranın ortaya çıkmasına yol açan tarihsel olaylar nelerdi?\",\n    \"Eşyaların ve mobilyaların bu binanın tasarımında ne gibi bir önemi vardı?\",\n    \"Bu odanın sakinlerinin günlük yaşamlarında bu manzaraya ne kadar yer verilmiş olabilir?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_007_ADE_val_00001126.jpg.jpg",
+      "source_dataset": "ade20k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T12:03:59.929505+00:00"
+    },
+    "ade20k_008_ADE_val_00001051.jpg": {
+      "sample_id": "ade20k_008_ADE_val_00001051.jpg",
+      "questions": [
+        "Bu üretim hattında çalışan insanlar ne gibi güvenlik önlemlerine sahip?",
+        "Bu robotlar hangi programlamaya göre çalışıyor ve bu programlama neyi hedefliyor?",
+        "Üretim hattının bu aşamasında kullanılan materyallerin seçimi için ne gibi kriterler geçerli?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu üretim hattında çalışan insanlar ne gibi güvenlik önlemlerine sahip?\",\n    \"Bu robotlar hangi programlamaya göre çalışıyor ve bu programlama neyi hedefliyor?\",\n    \"Üretim hattının bu aşamasında kullanılan materyallerin seçimi için ne gibi kriterler geçerli?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_008_ADE_val_00001051.jpg.jpg",
+      "source_dataset": "ade20k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T12:04:11.755232+00:00"
+    },
+    "ade20k_009_ADE_val_00000611.jpg": {
+      "sample_id": "ade20k_009_ADE_val_00000611.jpg",
+      "questions": [
+        "Bu teknenin ne amaçla kullanıldığı hakkında ne düşünüyorsunuz?",
+        "Bu adamın bu teknede ne yaptığına dair geçmişi hakkında ne biliyorsunuz?",
+        "Bu teknenin bu kişilerle ilişkisi nedir ve bu konumda ne yapılıyor olabilir?"
+      ],
+      "raw_outputs": [
+        "```json\n{\"questions\": [\"Bu teknenin ne amaçla kullanıldığı hakkında ne düşünüyorsunuz?\", \"Bu adamın bu teknede ne yaptığına dair geçmişi hakkında ne biliyorsunuz?\", \"Bu teknenin bu kişilerle ilişkisi nedir ve bu konumda ne yapılıyor olabilir?\"]}\n```"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_009_ADE_val_00000611.jpg.jpg",
+      "source_dataset": "ade20k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T12:04:21.164912+00:00"
+    }
+  }
+}

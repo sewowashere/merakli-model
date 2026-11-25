@@ -1,0 +1,605 @@
+{
+  "meta": {
+    "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+    "prompt_key": "judge_aligned_curiosity_v1",
+    "prompt_sha": "ed5bc0df8928",
+    "num_questions": 3,
+    "language": "Türkçe",
+    "temperature": 0.7,
+    "benchmark_manifest_sha": "cdfebc99f6706d72",
+    "rerun_manifest_sha": "c081c70c08122c7f",
+    "rerun_image_count": 30,
+    "rerun_targets": {
+      "coco": 10,
+      "flickr30k": 10,
+      "ade20k": 10
+    },
+    "model_key": "qwen4b",
+    "model_label": "Qwen3-VL-4B-Instruct",
+    "model_id": "Qwen/Qwen3-VL-4B-Instruct",
+    "tier": "small",
+    "created_utc": "2026-10-20T11:37:27.746324+00:00"
+  },
+  "samples": {
+    "coco_000_17959": {
+      "sample_id": "coco_000_17959",
+      "questions": [
+        "Bu kitesin uçuşu ne tür bir etkinlikte gerçekleşiyor olabilir?",
+        "Bu kitesi gören insanların genellikle ne duygularını yaşıyor olabilir?",
+        "Bu kitesin tasarımında hangi amaçlar doğrultusunda detaylar seçilmiş olabilir?"
+      ],
+      "raw_outputs": [
+        "{\n  \"questions\": [\n    \"Bu kitesin uçuşu ne tür bir etkinlikte gerçekleşiyor olabilir?\",\n    \"Bu kitesi gören insanların genellikle ne duygularını yaşıyor olabilir?\",\n    \"Bu kitesin tasarımında hangi amaçlar doğrultusunda detaylar seçilmiş olabilir?\"\n  ]\n}"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/coco/coco_000_17959.jpg",
+      "source_dataset": "coco",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:37:47.764406+00:00"
+    },
+    "coco_001_179112": {
+      "sample_id": "coco_001_179112",
+      "questions": [
+        "Bu kişinin telefonunu nasıl tuttuğunu nasıl düşünüyorsun?",
+        "Bu görüntüdeki kişinin bu an için ne kadar önemli bir an yaşadığını nasıl değerlendirirsin?",
+        "Bu kişinin bu pozda neden bu şekilde elini tuttuğunu nasıl yorumlarsın?"
+      ],
+      "raw_outputs": [
+        "{\"questions\": [\"Bu kişinin telefonunu nasıl tuttuğunu nasıl düşünüyorsun?\", \"Bu görüntüdeki kişinin bu an için ne kadar önemli bir an yaşadığını nasıl değerlendirirsin?\", \"Bu kişinin bu pozda neden bu şekilde elini tuttuğunu nasıl yorumlarsın?\"]}"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/coco/coco_001_179112.jpg",
+      "source_dataset": "coco",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:38:01.441882+00:00"
+    },
+    "coco_002_154087": {
+      "sample_id": "coco_002_154087",
+      "questions": [
+        "Bu kişilerin bu yerde ne yapmak için burada olduğunu nasıl anlayabiliriz?",
+        "Bu dağın bu tür etkinlikler için ne kadar yüksek olduğunu düşünüyorsunuz?",
+        "Bu yerdeki insanların ne zaman bu pozisyonda olduğunu tahmin edebilir misiniz?"
+      ],
+      "raw_outputs": [
+        "{\"questions\": [\"Bu kişilerin bu yerde ne yapmak için burada olduğunu nasıl anlayabiliriz?\", \"Bu dağın bu tür etkinlikler için ne kadar yüksek olduğunu düşünüyorsunuz?\", \"Bu yerdeki insanların ne zaman bu pozisyonda olduğunu tahmin edebilir misiniz?\"]}"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/coco/coco_002_154087.jpg",
+      "source_dataset": "coco",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:38:18.833804+00:00"
+    },
+    "coco_003_103585": {
+      "sample_id": "coco_003_103585",
+      "questions": [
+        "Bu banyonun tasarımında neden sıcak ışık kullanılmıştır?",
+        "Bu banyonun içindeki tavan açıklaması ne işe yarayabilir?",
+        "Bu banyonun içindeki lavaboların kullanımı ne tür bir günlük rutinle ilişkilidir?"
+      ],
+      "raw_outputs": [
+        "{\"questions\": [\"Bu banyonun tasarımında neden sıcak ışık kullanılmıştır?\", \"Bu banyonun içindeki tavan açıklaması ne işe yarayabilir?\", \"Bu banyonun içindeki lavaboların kullanımı ne tür bir günlük rutinle ilişkilidir?\"]}"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/coco/coco_003_103585.jpg",
+      "source_dataset": "coco",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:38:35.155507+00:00"
+    },
+    "coco_004_101780": {
+      "sample_id": "coco_004_101780",
+      "questions": [
+        "Bu hayvanların yaşadığı alanın doğal yaşamı nasıl etkilendiği düşünülür?",
+        "Bu gölgeli alanın, hayvanların yemek yediği zamanlar için özel olarak tasarlandığı düşünülür mü?",
+        "Bu hayvanların yaşadığı ortamda, diğer hayvanlar veya yaşam biçimleri nasıl etkileşim içinde olabilir?"
+      ],
+      "raw_outputs": [
+        "{\n  \"questions\": [\n    \"Bu hayvanların yaşadığı alanın doğal yaşamı nasıl etkilendiği düşünülür?\"\n  ]\n}",
+        "{\n  \"questions\": [\n    \"Bu gölgeli alanın, hayvanların yemek yediği zamanlar için özel olarak tasarlandığı düşünülür mü?\",\n    \"Bu hayvanların yaşadığı ortamda, diğer hayvanlar veya yaşam biçimleri nasıl etkileşim içinde olabilir?\"\n  ]\n}"
+      ],
+      "usage": [
+        null,
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/coco/coco_004_101780.jpg",
+      "source_dataset": "coco",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:39:06.434014+00:00"
+    },
+    "coco_005_195842": {
+      "sample_id": "coco_005_195842",
+      "questions": [
+        "Oyuncunun oyunu ne kadar ilerlediğini nasıl tahmin edebiliriz?",
+        "Oyuncunun bu oyunu oynarken ne kadar ciddi bir şekilde odaklandığını nasıl değerlendirebiliriz?",
+        "Bu oyunun oynandığı yerde ne tür bir yaşam tarzı veya çevresel koşullar var?"
+      ],
+      "raw_outputs": [
+        "{\"questions\": [\"Oyuncunun oyunu ne kadar ilerlediğini nasıl tahmin edebiliriz?\", \"Oyuncunun bu oyunu oynarken ne kadar ciddi bir şekilde odaklandığını nasıl değerlendirebiliriz?\", \"Bu oyunun oynandığı yerde ne tür bir yaşam tarzı veya çevresel koşullar var?\" ]}"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/coco/coco_005_195842.jpg",
+      "source_dataset": "coco",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:39:26.056525+00:00"
+    },
+    "coco_006_17207": {
+      "sample_id": "coco_006_17207",
+      "questions": [
+        "Bu otobüsün yolcu taşıma hizmeti için ne tür bir hizmet sunuyor olabilir?",
+        "Bu otobüsün arka tarafındaki yazılar ve numarası, bu taşıma hizmetinin hangi bölgesiyle ilişkili olduğunu nasıl belirtiyor?",
+        "Bu otobüsün sürücüsü, yolcuları neden bu pozisyonda bekletiyor olabilir?"
+      ],
+      "raw_outputs": [
+        "{\n  \"questions\": [\n    \"Bu otobüsün yolcu taşıma hizmeti için ne tür bir hizmet sunuyor olabilir?\",\n    \"Bu otobüsün arka tarafındaki yazılar ve numarası, bu taşıma hizmetinin hangi bölgesiyle ilişkili olduğunu nasıl belirtiyor?\",\n    \"Bu otobüsün sürücüsü, yolcuları neden bu pozisyonda bekletiyor olabilir?\"\n  ]\n}"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/coco/coco_006_17207.jpg",
+      "source_dataset": "coco",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:39:46.825633+00:00"
+    },
+    "coco_007_163117": {
+      "sample_id": "coco_007_163117",
+      "questions": [
+        "Bu insanlar neden bu şekilde kameraya dönük duruyor?",
+        "Kollarındaki kemerler ne işe yarıyor olabilir?",
+        "Bu etkinlik hangi tür bir festival veya etkinlik olabilir?"
+      ],
+      "raw_outputs": [
+        "{\"questions\": [\"Bu insanlar neden bu şekilde kameraya dönük duruyor?\", \"Kollarındaki kemerler ne işe yarıyor olabilir?\", \"Bu etkinlik hangi tür bir festival veya etkinlik olabilir?\"]}"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/coco/coco_007_163117.jpg",
+      "source_dataset": "coco",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:39:59.775624+00:00"
+    },
+    "coco_008_45472": {
+      "sample_id": "coco_008_45472",
+      "questions": [
+        "Bu dini objenin içindeki çiçeklerin ne işe yaradığı nedir?",
+        "Bu türün içindeki meyveler, bu yerde nasıl bir sembolik veya pratik rol oynar?",
+        "Bu türün içindeki meyveler ve çiçekler, bu türdeki diğer nesnelerle nasıl bir bağda bulunur?"
+      ],
+      "raw_outputs": [
+        "{\"questions\": [\"Bu dini objenin içindeki çiçeklerin ne işe yaradığı nedir?\", \"Bu türün içindeki meyveler, bu yerde nasıl bir sembolik veya pratik rol oynar?\", \"Bu türün içindeki meyveler ve çiçekler, bu türdeki diğer nesnelerle nasıl bir bağda bulunur?\"]}"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/coco/coco_008_45472.jpg",
+      "source_dataset": "coco",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:40:18.441343+00:00"
+    },
+    "coco_009_18837": {
+      "sample_id": "coco_009_18837",
+      "questions": [
+        "Bu kamyonun içindeki maddeler neden bu şekilde taşınmaktadır?",
+        "Bu kamyonun görevi ne olabilir?",
+        "Bu kamyonun sürücüsü ve diğer kişilerin görevleri ne olabilir?"
+      ],
+      "raw_outputs": [
+        "{\"questions\": [\"Bu kamyonun içindeki maddeler neden bu şekilde taşınmaktadır?\", \"Bu kamyonun görevi ne olabilir?\", \"Bu kamyonun sürücüsü ve diğer kişilerin görevleri ne olabilir?\"]}"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/coco/coco_009_18837.jpg",
+      "source_dataset": "coco",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:40:34.475393+00:00"
+    },
+    "flickr30k_000_8016751611.jpg": {
+      "sample_id": "flickr30k_000_8016751611.jpg",
+      "questions": [
+        "Bu bisikletçilerin yarışında ne tür bir strateji takip ettiğini nasıl tahmin edebiliriz?",
+        "Bu takımın yarış sırasında ne kadar hızlı ilerlemeye çalıştığını nasıl ölçebiliriz?",
+        "Bu bisikletçilerin yarış sırasında birbirleriyle nasıl iletişim kurduğunu görebilir miyiz?"
+      ],
+      "raw_outputs": [
+        "{\"questions\": [\"Bu bisikletçilerin yarışında ne tür bir strateji takip ettiğini nasıl tahmin edebiliriz?\", \"Bu takımın yarış sırasında ne kadar hızlı ilerlemeye çalıştığını nasıl ölçebiliriz?\", \"Bu bisikletçilerin yarış sırasında birbirleriyle nasıl iletişim kurduğunu görebilir miyiz?\"]}"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_000_8016751611.jpg.jpg",
+      "source_dataset": "flickr30k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:40:50.233447+00:00"
+    },
+    "flickr30k_001_6978881720.jpg": {
+      "sample_id": "flickr30k_001_6978881720.jpg",
+      "questions": [
+        "Bu kişinin neden bu silahla hedefe odaklandığını nasıl düşünüyorsunuz?",
+        "Bu atış alanının genel amacını ne olabilir?",
+        "Bu kişinin bu pozisyonda ne kadar uzun süre kalması gerektiğini düşünüyorsunuz?"
+      ],
+      "raw_outputs": [
+        "{\"questions\": [\"Bu kişinin neden bu silahla hedefe odaklandığını nasıl düşünüyorsunuz?\", \"Bu atış alanının genel amacını ne olabilir?\", \"Bu kişinin bu pozisyonda ne kadar uzun süre kalması gerektiğini düşünüyorsunuz?\"]}"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_001_6978881720.jpg.jpg",
+      "source_dataset": "flickr30k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:41:02.786524+00:00"
+    },
+    "flickr30k_002_5498941021.jpg": {
+      "sample_id": "flickr30k_002_5498941021.jpg",
+      "questions": [
+        "Bu işçi, çatı üzerinde ne kadar yüksek bir yerde çalışıyor?",
+        "Çatı yapımında kullanılan bambu çubuklar neden bu şekilde yerleştirildi?",
+        "İşçi, çatı üzerindeki görevini tamamlamak için ne zaman veya neyi bekliyor olabilir?"
+      ],
+      "raw_outputs": [
+        "{\n  \"questions\": [\n    \"Bu işçi, çatı üzerinde ne kadar yüksek bir yerde çalışıyor?\"\n  ]\n}",
+        "{\"questions\": [\"Çatı yapımında kullanılan bambu çubuklar neden bu şekilde yerleştirildi?\", \"İşçi, çatı üzerindeki görevini tamamlamak için ne zaman veya neyi bekliyor olabilir?\"]}"
+      ],
+      "usage": [
+        null,
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_002_5498941021.jpg.jpg",
+      "source_dataset": "flickr30k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:41:23.653997+00:00"
+    },
+    "flickr30k_003_6563291133.jpg": {
+      "sample_id": "flickr30k_003_6563291133.jpg",
+      "questions": [
+        "Bu kucaklanma, ne tür bir etkinlik veya anlık bir durumun parçası olabilir?",
+        "Bu kucaklanma, kimlerin birbirleriyle nasıl bir bağ kurmuş olabilir?",
+        "Bu anlık kucaklanma, ne tür bir duygusal veya sosyal bağın yansıması olabilir?"
+      ],
+      "raw_outputs": [
+        "{\n  \"questions\": [\n    \"Bu kucaklanma, ne tür bir etkinlik veya anlık bir durumun parçası olabilir?\"\n  ]\n}",
+        "{\"questions\": [\"Bu kucaklanma, kimlerin birbirleriyle nasıl bir bağ kurmuş olabilir?\", \"Bu anlık kucaklanma, ne tür bir duygusal veya sosyal bağın yansıması olabilir?\"]}"
+      ],
+      "usage": [
+        null,
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_003_6563291133.jpg.jpg",
+      "source_dataset": "flickr30k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:41:47.679238+00:00"
+    },
+    "flickr30k_004_2169788484.jpg": {
+      "sample_id": "flickr30k_004_2169788484.jpg",
+      "questions": [
+        "Bu iki kişinin suyun içinde oturduğu bu durumun nedeni nedir?",
+        "Köpek, bu iki kişinin ne yapmakta olduğunu anlamak için ne yapmaktadır?",
+        "İkinci kişi, kendi çubuğunu tutarken neden bu şekilde duruyor?"
+      ],
+      "raw_outputs": [
+        "{\n  \"questions\": [\n    \"Bu iki kişinin suyun içinde oturduğu bu durumun nedeni nedir?\",\n    \"Köpek, bu iki kişinin ne yapmakta olduğunu anlamak için ne yapmaktadır?\",\n    \"İkinci kişi, kendi çubuğunu tutarken neden bu şekilde duruyor?\"\n  ]\n}"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_004_2169788484.jpg.jpg",
+      "source_dataset": "flickr30k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:42:01.347106+00:00"
+    },
+    "flickr30k_005_441212506.jpg": {
+      "sample_id": "flickr30k_005_441212506.jpg",
+      "questions": [
+        "Bu üç köpek, birbirleriyle ne tür bir etkileşimde olabilir?",
+        "Bu sahneye gelen köpeklerin, bu oyunun ne tür bir amacı veya nedeni olabilir?",
+        "Bu köpeklerin koştuğu yerde, diğer canlılar veya engeller olabilir mi?"
+      ],
+      "raw_outputs": [
+        "{\"questions\": [\"Bu üç köpek, birbirleriyle ne tür bir etkileşimde olabilir?\" , \"Bu sahneye gelen köpeklerin, bu oyunun ne tür bir amacı veya nedeni olabilir?\" , \"Bu köpeklerin koştuğu yerde, diğer canlılar veya engeller olabilir mi?\"]}"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_005_441212506.jpg.jpg",
+      "source_dataset": "flickr30k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:42:15.631224+00:00"
+    },
+    "flickr30k_006_54817316.jpg": {
+      "sample_id": "flickr30k_006_54817316.jpg",
+      "questions": [
+        "Neden bu yatakta uyuyor?",
+        "Bu kişinin kıyafetleri neden bu şekilde seçilmiş olabilir?",
+        "Bu durumun amacı ne olabilir?"
+      ],
+      "raw_outputs": [
+        "{\"questions\": [\"Neden bu yatakta uyuyor?\" , \"Bu kişinin kıyafetleri neden bu şekilde seçilmiş olabilir?\" , \"Bu durumun amacı ne olabilir?\" ]}"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_006_54817316.jpg.jpg",
+      "source_dataset": "flickr30k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:42:27.465858+00:00"
+    },
+    "flickr30k_007_2773744784.jpg": {
+      "sample_id": "flickr30k_007_2773744784.jpg",
+      "questions": [
+        "Bu iki kişinin arasında ne gibi bir ilişki var?",
+        "Bu anlık etkileşim, hangi bir etkinlik veya olay sırasında gerçekleşiyor olabilir?",
+        "Bu tür bir etkinlikte, bu kişilerin rol ve beklentileri ne olabilir?"
+      ],
+      "raw_outputs": [
+        "{\n  \"questions\": [\n    \"Bu iki kişinin arasında ne gibi bir ilişki var?\",\n    \"Bu anlık etkileşim, hangi bir etkinlik veya olay sırasında gerçekleşiyor olabilir?\",\n    \"Bu tür bir etkinlikte, bu kişilerin rol ve beklentileri ne olabilir?\"\n  ]\n}"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_007_2773744784.jpg.jpg",
+      "source_dataset": "flickr30k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:42:41.102894+00:00"
+    },
+    "flickr30k_008_2289762817.jpg": {
+      "sample_id": "flickr30k_008_2289762817.jpg",
+      "questions": [
+        "Bu kişi, ne zaman bu yemeği yedi?",
+        "Bu kişi, yemeğin ne tür bir yemeğe ait olduğunu nasıl biliyor olabilir?",
+        "Bu mekanda, bu kişiyle aynı zamanda diğer kişilerin ne yapmakta olduğunu düşünüyorsanız, bu durumun nedeni nedir?"
+      ],
+      "raw_outputs": [
+        "{\n  \"questions\": [\n    \"Bu kişi, ne zaman bu yemeği yedi?\"\n  ]\n}",
+        "{\"questions\": [\"Bu kişi, yemeğin ne tür bir yemeğe ait olduğunu nasıl biliyor olabilir?\", \"Bu mekanda, bu kişiyle aynı zamanda diğer kişilerin ne yapmakta olduğunu düşünüyorsanız, bu durumun nedeni nedir?\"]}"
+      ],
+      "usage": [
+        null,
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_008_2289762817.jpg.jpg",
+      "source_dataset": "flickr30k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:43:04.424241+00:00"
+    },
+    "flickr30k_009_4950715878.jpg": {
+      "sample_id": "flickr30k_009_4950715878.jpg",
+      "questions": [
+        "Bu kadının giydiği elbette ne zaman giydiği düşünülüyor?",
+        "Bu grup insanın birlikte yürüdüğü yerde ne tür bir etkinlik ya da amaç olabilir?",
+        "Bu durumda neden bu şekilde yürüyorlar? Belki bir buluş ya da bir etkinlik için bekliyorlar?"
+      ],
+      "raw_outputs": [
+        "{\n  \"questions\": [\n    \"Bu kadının giydiği elbette ne zaman giydiği düşünülüyor?\",\n    \"Bu grup insanın birlikte yürüdüğü yerde ne tür bir etkinlik ya da amaç olabilir?\",\n    \"Bu durumda neden bu şekilde yürüyorlar? Belki bir buluş ya da bir etkinlik için bekliyorlar?\"\n  ]\n}"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_009_4950715878.jpg.jpg",
+      "source_dataset": "flickr30k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:43:20.076111+00:00"
+    },
+    "ade20k_000_ADE_val_00000784.jpg": {
+      "sample_id": "ade20k_000_ADE_val_00000784.jpg",
+      "questions": [
+        "Bisikletli, bu yolda neden yavaşça ilerliyor?",
+        "Bu tarihi bina, hangi tür bir kurum veya yapı olabilir?",
+        "Bisikletli, neden bu yöne doğru yol alıyor?"
+      ],
+      "raw_outputs": [
+        "{\n  \"questions\": [\n    \"Bisikletli, bu yolda neden yavaşça ilerliyor?\",\n    \"Bu tarihi bina, hangi tür bir kurum veya yapı olabilir?\",\n    \"Bisikletli, neden bu yöne doğru yol alıyor?\"\n  ]\n}"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_000_ADE_val_00000784.jpg.jpg",
+      "source_dataset": "ade20k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:43:53.079430+00:00"
+    },
+    "ade20k_001_ADE_val_00001151.jpg": {
+      "sample_id": "ade20k_001_ADE_val_00001151.jpg",
+      "questions": [
+        "Bu yatak örtüsünün deseni ne zaman veya neden değiştirildi?",
+        "Yatakta yatak örtüsünün altında kalan matyasın türü ne olabilir?",
+        "Bu odanın genel atmosferi ne zaman veya neye yönelik olarak tasarlandığını nasıl tahmin edebiliriz?"
+      ],
+      "raw_outputs": [
+        "{\n  \"questions\": [\n    \"Bu yatak örtüsünün deseni ne zaman veya neden değiştirildi?\",\n    \"Yatakta yatak örtüsünün altında kalan matyasın türü ne olabilir?\",\n    \"Bu odanın genel atmosferi ne zaman veya neye yönelik olarak tasarlandığını nasıl tahmin edebiliriz?\"\n  ]\n}"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_001_ADE_val_00001151.jpg.jpg",
+      "source_dataset": "ade20k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:44:27.150698+00:00"
+    },
+    "ade20k_002_ADE_val_00000675.jpg": {
+      "sample_id": "ade20k_002_ADE_val_00000675.jpg",
+      "questions": [
+        "Bu dağlık alanın tarihi önemi nedir?",
+        "Bu tarla, doğal olarak oluşmuş mu yoksa insan tarafından şekillendirilmiş bir tarım alanı mı?",
+        "Bu bölgede yaşayan canlıların yaşam tarzı ve davranışları nasıl olabilir?"
+      ],
+      "raw_outputs": [
+        "{\n  \"questions\": [\n    \"Bu dağlık alanın tarihi önemi nedir?\",\n    \"Bu tarla, doğal olarak oluşmuş mu yoksa insan tarafından şekillendirilmiş bir tarım alanı mı?\",\n    \"Bu bölgede yaşayan canlıların yaşam tarzı ve davranışları nasıl olabilir?\"\n  ]\n}"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_002_ADE_val_00000675.jpg.jpg",
+      "source_dataset": "ade20k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:44:56.687328+00:00"
+    },
+    "ade20k_003_ADE_val_00000556.jpg": {
+      "sample_id": "ade20k_003_ADE_val_00000556.jpg",
+      "questions": [
+        "Bu yürüyüş yolu, bu kişi için ne kadar uzun bir yürüyüş yoludur?",
+        "Bu yolu izleyen kişi, bu yolda ne zaman başlamış olabilir?",
+        "Bu yolu izleyen kişi, bu yola neden gelmiştir?"
+      ],
+      "raw_outputs": [
+        "{\n  \"questions\": [\n    \"Bu yürüyüş yolu, bu kişi için ne kadar uzun bir yürüyüş yoludur?\",\n    \"Bu yolu izleyen kişi, bu yolda ne zaman başlamış olabilir?\",\n    \"Bu yolu izleyen kişi, bu yola neden gelmiştir?\"\n  ]\n}"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_003_ADE_val_00000556.jpg.jpg",
+      "source_dataset": "ade20k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:45:29.791636+00:00"
+    },
+    "ade20k_004_ADE_val_00000374.jpg": {
+      "sample_id": "ade20k_004_ADE_val_00000374.jpg",
+      "questions": [
+        "Bu oyun masasının sahibi kim olabilir?",
+        "Bu oyun masasının ne zaman kullanıldığına dair bir geçmiş var mı?",
+        "Bu odanın kullanım amacı, evin başka bir bölümle nasıl ilişkili olabilir?"
+      ],
+      "raw_outputs": [
+        "{\n  \"questions\": [\n    \"Bu oyun masasının sahibi kim olabilir?\"\n  ]\n}",
+        "{\n  \"questions\": [\n    \"Bu oyun masasının ne zaman kullanıldığına dair bir geçmiş var mı?\",\n    \"Bu odanın kullanım amacı, evin başka bir bölümle nasıl ilişkili olabilir?\"\n  ]\n}"
+      ],
+      "usage": [
+        null,
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_004_ADE_val_00000374.jpg.jpg",
+      "source_dataset": "ade20k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:45:59.330292+00:00"
+    },
+    "ade20k_005_ADE_val_00001096.jpg": {
+      "sample_id": "ade20k_005_ADE_val_00001096.jpg",
+      "questions": [
+        "Bu banyo, neden bu şekilde tasarlanmış olabilir?",
+        "Banyo içindeki tüm eşyaların kullanım amacını nasıl düşünüyorsunuz?",
+        "Bu banyo, muhtemelen hangi tür bir yerde kullanılıyor?"
+      ],
+      "raw_outputs": [
+        "{\"questions\": [\"Bu banyo, neden bu şekilde tasarlanmış olabilir?\", \"Banyo içindeki tüm eşyaların kullanım amacını nasıl düşünüyorsunuz?\", \"Bu banyo, muhtemelen hangi tür bir yerde kullanılıyor?\"]}"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_005_ADE_val_00001096.jpg.jpg",
+      "source_dataset": "ade20k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:46:31.269778+00:00"
+    },
+    "ade20k_006_ADE_val_00000194.jpg": {
+      "sample_id": "ade20k_006_ADE_val_00000194.jpg",
+      "questions": [
+        "Bu çim ve ağaçların oluşturduğu doğal alanın ne zaman ve neden bu şekilde düzenlendiğini nasıl tahmin edebiliriz?",
+        "Bu çimlerin yapısı ve yerleştirilme şekli, bu alanın doğal bir orman parçası olup olmadığını nasıl belirleyebiliriz?",
+        "Bu tür çimlerin etrafındaki ağaçların yapısı ve yoğunluğu, bu alanı insan tarafından nasıl bir tasarım veya doğal yaşam alanına dönüştürüldüğünü nasıl açıklar?"
+      ],
+      "raw_outputs": [
+        "{\n  \"questions\": [\n    \"Bu çim ve ağaçların oluşturduğu doğal alanın ne zaman ve neden bu şekilde düzenlendiğini nasıl tahmin edebiliriz?\",\n    \"Bu çimlerin yapısı ve yerleştirilme şekli, bu alanın doğal bir orman parçası olup olmadığını nasıl belirleyebiliriz?\",\n    \"Bu tür çimlerin etrafındaki ağaçların yapısı ve yoğunluğu, bu alanı insan tarafından nasıl bir tasarım veya doğal yaşam alanına dönüştürüldüğünü nasıl açıklar?\"\n  ]\n}"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_006_ADE_val_00000194.jpg.jpg",
+      "source_dataset": "ade20k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:46:59.617577+00:00"
+    },
+    "ade20k_007_ADE_val_00001126.jpg": {
+      "sample_id": "ade20k_007_ADE_val_00001126.jpg",
+      "questions": [
+        "Bu yatak odasının mimari tasarımı, iç mekanı nasıl etkilemiştir?",
+        "Yatak örtüsünün deseni, odanın genel atmosferini nasıl etkilemiştir?",
+        "Odada yer alan bu koltuk, neden bu konumda yer alıyor?"
+      ],
+      "raw_outputs": [
+        "{\n  \"questions\": [\n    \"Bu yatak odasının mimari tasarımı, iç mekanı nasıl etkilemiştir?\",\n    \"Yatak örtüsünün deseni, odanın genel atmosferini nasıl etkilemiştir?\",\n    \"Odada yer alan bu koltuk, neden bu konumda yer alıyor?\"\n  ]\n}"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_007_ADE_val_00001126.jpg.jpg",
+      "source_dataset": "ade20k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:47:21.497247+00:00"
+    },
+    "ade20k_008_ADE_val_00001051.jpg": {
+      "sample_id": "ade20k_008_ADE_val_00001051.jpg",
+      "questions": [
+        "Bu otomotiv üretim hattında robotların görevi nedir?",
+        "Bu araç gövdesi hangi aşamada olabilir?",
+        "Bu tür üretim hattında robotların hareketleri nedeniyle ne tür bir süreç gerçekleşiyor?"
+      ],
+      "raw_outputs": [
+        "{\n  \"questions\": [\n    \"Bu otomotiv üretim hattında robotların görevi nedir?\",\n    \"Bu araç gövdesi hangi aşamada olabilir?\",\n    \"Bu tür üretim hattında robotların hareketleri nedeniyle ne tür bir süreç gerçekleşiyor?\"\n  ]\n}"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_008_ADE_val_00001051.jpg.jpg",
+      "source_dataset": "ade20k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:47:52.699509+00:00"
+    },
+    "ade20k_009_ADE_val_00000611.jpg": {
+      "sample_id": "ade20k_009_ADE_val_00000611.jpg",
+      "questions": [
+        "Bu teknik aletin ne işe yaradığı nedir?",
+        "Gördüğünüz bu durumun, ne zaman ve nerede gerçekleştiği düşünülür?",
+        "Bu kişinin bu tür bir araçla genellikle ne tür faaliyetler yapması beklenir?"
+      ],
+      "raw_outputs": [
+        "{\n  \"questions\": [\n    \"Bu teknik aletin ne işe yaradığı nedir?\",\n    \"Gördüğünüz bu durumun, ne zaman ve nerede gerçekleştiği düşünülür?\",\n    \"Bu kişinin bu tür bir araçla genellikle ne tür faaliyetler yapması beklenir?\"\n  ]\n}"
+      ],
+      "usage": [
+        null
+      ],
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_009_ADE_val_00000611.jpg.jpg",
+      "source_dataset": "ade20k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:48:10.850251+00:00"
+    }
+  }
+}

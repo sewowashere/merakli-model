@@ -1,0 +1,73 @@
+{
+  "identity": {
+    "seed": 42,
+    "source": {
+      "ad": "openimages",
+      "split": "train",
+      "csv_url": "https://storage.googleapis.com/openimages/2018_04/train/train-images-boxable-with-rotation.csv",
+      "gorsel_url": "https://s3.amazonaws.com/open-images-dataset/{split}/{id}.jpg"
+    },
+    "validation_model": "gemini-3.1-flash-lite",
+    "teacher_model": "gemini-3.8-flash",
+    "sicaklik_uretim": 0.8,
+    "maksimum_gorsel_boyutu": 896,
+    "galeri_boyutu": 300,
+    "prompt_surumu": "judge_aligned_curiosity_v1_noleak",
+    "prompt_sha256": "e213e1385d6210b90781c7398b7e71f36beae4aa01a55d6e9be8978f5571fc80"
+  },
+  "provenance": {
+    "pool_csv": {
+      "etag": "\"a4ac0bcedb5c2df4d1b1230dc6b41b8f\"",
+      "content_length": "638407721",
+      "last_modified": "Thu, 17 May 2018 14:33:46 GMT",
+      "csv_url": "https://storage.googleapis.com/openimages/2018_04/train/train-images-boxable-with-rotation.csv"
+    }
+  },
+  "birlestirmeler": [
+    {
+      "utc": "2026-11-04T17:25:57.587158+00:00",
+      "kaynaklar": [
+        "teacher_openimages_batch_v1",
+        "teacher_openimages_batch_v2",
+        "teacher_openimages_30q_v2"
+      ],
+      "temel": "teacher_openimages_batch_v1",
+      "yerinde": true,
+      "uyarilar": [
+        "teacher_openimages_batch_v2: prompt_sha256 farklı ('e213e1385d6210b90781c7398b7e71f36beae4aa01a55d6e9be8978f5571fc80' ≠ temel '41461823b505501370d1e249fd9d0247624c6d7d48a61bfe381a11b74cbfa770')",
+        "teacher_openimages_30q_v2: validation_model farklı ('gemini-3.5-flash-lite' ≠ temel 'gemini-3.1-flash-lite')"
+      ],
+      "ozet": {
+        "teacher_openimages_batch_v2": {
+          "gorsel_eksik": 24,
+          "alinan": 77,
+          "kabul_alinan": 53
+        },
+        "teacher_openimages_30q_v2": {
+          "gorsel_eksik": 310,
+          "alinan": 610,
+          "kabul_alinan": 300
+        }
+      },
+      "catisan_karar": 0,
+      "sha_uyusmazligi": 0
+    }
+  ],
+  "kimlik_degisiklikleri": [
+    {
+      "utc": "2026-11-04T17:25:58.267087+00:00",
+      "kaynak": "teacher_openimages_batch_v2",
+      "eski": {
+        "prompt_sha256": "41461823b505501370d1e249fd9d0247624c6d7d48a61bfe381a11b74cbfa770",
+        "prompt_surumu": "judge_aligned_curiosity_v1_noleak",
+        "validation_model": "gemini-3.1-flash-lite"
+      },
+      "yeni": {
+        "prompt_sha256": "e213e1385d6210b90781c7398b7e71f36beae4aa01a55d6e9be8978f5571fc80",
+        "prompt_surumu": "judge_aligned_curiosity_v1_noleak",
+        "validation_model": "gemini-3.1-flash-lite"
+      },
+      "neden": "dogrulama promptu degisti; uretim promptu ayni"
+    }
+  ]
+}

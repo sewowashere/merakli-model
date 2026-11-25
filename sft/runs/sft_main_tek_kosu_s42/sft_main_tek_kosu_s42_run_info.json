@@ -1,0 +1,174 @@
+{
+ "utc": "2026-11-11T09:32:51.542857+00:00",
+ "kosu": "sft_main_tek_kosu_s42",
+ "n_train": 1000,
+ "n_val": 50,
+ "ayar": {
+  "model_id": "google/gemma-3-4b-it",
+  "run_adi": "teacher_openimages_batch_v1",
+  "bolme_surumu": "split_v1",
+  "test_n": 100,
+  "val_n": 50,
+  "bolme_seed": 42,
+  "veri_surumu": "data_v1",
+  "kisa_yonerge": "Bu görsel hakkında 3 merak sorusu sor.",
+  "seed": 42,
+  "tam_deterministik": true,
+  "checkpointler": [
+   250,
+   500,
+   1000
+  ],
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "lora_hedef": ".*language_model.*\\.(q_proj|k_proj|v_proj|o_proj|gate_proj|up_proj|down_proj)$",
+  "ogrenme_orani": 0.0001,
+  "lr_programi": "constant_with_warmup",
+  "warmup_adim": 5,
+  "batch": 2,
+  "grad_birikim": 5,
+  "max_uzunluk": 1024,
+  "uretim": {
+   "do_sample": false,
+   "max_new_tokens": 256
+  }
+ },
+ "efektif_batch": 10,
+ "veri_sha256": {
+  "train_1000": "1845e92aa76262e189015d58023b1ea377a9bd6c7b88709d86e9a2a140e3d333",
+  "val": "8d4634b2ba8da9b93c9978c774d22259b0e4cf6cfd7e4b2e6fcb40c9d5be0d5d"
+ },
+ "bolme": "split_v1",
+ "checkpointler": {
+  "250": {
+   "adim": 25,
+   "val_loss": 1.7522884607315063,
+   "yol": "/content/drive/MyDrive/merakli_model/sft/runs/sft_main_tek_kosu_s42/cp_250"
+  },
+  "500": {
+   "adim": 50,
+   "val_loss": 1.6451621055603027,
+   "yol": "/content/drive/MyDrive/merakli_model/sft/runs/sft_main_tek_kosu_s42/cp_500"
+  },
+  "1000": {
+   "adim": 100,
+   "val_loss": 1.563637375831604,
+   "yol": "/content/drive/MyDrive/merakli_model/sft/runs/sft_main_tek_kosu_s42/cp_1000"
+  }
+ },
+ "en_iyi_checkpoint": 1000,
+ "val_loss_tum": {
+  "25": 1.7522884607315063,
+  "50": 1.6451621055603027,
+  "75": 1.5781240463256836,
+  "100": 1.563637375831604
+ },
+ "egitim_loss": [
+  [
+   5,
+   2.7986507415771484
+  ],
+  [
+   10,
+   2.0901473999023437
+  ],
+  [
+   15,
+   1.8706390380859375
+  ],
+  [
+   20,
+   1.7697011947631835
+  ],
+  [
+   25,
+   1.733396339416504
+  ],
+  [
+   30,
+   1.7802700042724608
+  ],
+  [
+   35,
+   1.6488262176513673
+  ],
+  [
+   40,
+   1.6535505294799804
+  ],
+  [
+   45,
+   1.6108057022094726
+  ],
+  [
+   50,
+   1.5244562149047851
+  ],
+  [
+   55,
+   1.580912208557129
+  ],
+  [
+   60,
+   1.6089700698852538
+  ],
+  [
+   65,
+   1.5252157211303712
+  ],
+  [
+   70,
+   1.61722412109375
+  ],
+  [
+   75,
+   1.518363857269287
+  ],
+  [
+   80,
+   1.5316499710083007
+  ],
+  [
+   85,
+   1.4648211479187012
+  ],
+  [
+   90,
+   1.485396385192871
+  ],
+  [
+   95,
+   1.4809886932373046
+  ],
+  [
+   100,
+   1.465735626220703
+  ]
+ ],
+ "egitim_suresi_sn": 5270,
+ "gpu": "NVIDIA L4",
+ "determinizm": {
+  "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+  "CUDA_DEVICE_MAX_CONNECTIONS": "1",
+  "tf32": false,
+  "cudnn_deterministic": true,
+  "cudnn_benchmark": false,
+  "sdpa": "math",
+  "use_deterministic_algorithms": true,
+  "gradyan_testi_gecti": true,
+  "seed": 42,
+  "tam_deterministik": true,
+  "gercek_cudnn_deterministic": true,
+  "gercek_cudnn_benchmark": false,
+  "gercek_deterministic_algorithms": true,
+  "gercek_tf32_matmul": false,
+  "gercek_CUBLAS_WORKSPACE_CONFIG": ":16:8"
+ },
+ "surumler": {
+  "transformers": "5.22.2",
+  "peft": "0.21.2",
+  "torch": "2.14.1+cu130"
+ },
+ "not": "SFT-main: eski veri seti (judge_aligned_curiosity_v1_noleak) filtresiz; tek koşu, 1 geçiş, sıralı örnekler"
+}

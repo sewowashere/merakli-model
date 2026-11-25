@@ -1,0 +1,1435 @@
+{
+  "meta": {
+    "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+    "prompt_key": "judge_aligned_curiosity_v1",
+    "prompt_sha": "ed5bc0df8928",
+    "num_questions": 3,
+    "language": "Türkçe",
+    "temperature": 0.7,
+    "benchmark_manifest_sha": "cdfebc99f6706d72",
+    "rerun_manifest_sha": "c081c70c08122c7f",
+    "rerun_image_count": 30,
+    "rerun_targets": {
+      "coco": 10,
+      "flickr30k": 10,
+      "ade20k": 10
+    },
+    "model_key": "openrouter_gemini31pro",
+    "model_label": "Gemini-3.1-Pro-Preview",
+    "model_id": "google/gemini-3.1-pro-preview",
+    "tier": "large",
+    "created_utc": "2026-10-20T11:29:08.603030+00:00"
+  },
+  "samples": {
+    "coco_000_17959": {
+      "sample_id": "coco_000_17959",
+      "questions": [
+        "Bu uçurtmalar özel bir festival veya yarışma için mi uçuruluyor?",
+        "Balık şeklindeki uçurtmaların tasarımı rüzgarda nasıl bir hareket sağlaması için yapılmış?",
+        "Arka plandaki kalabalık bu uçurtma etkinliğini izlemek için mi toplandı, yoksa başka bir etkinlik mi var?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu uçurtmalar özel bir festival veya yarışma için mi uçuruluyor?\",\n    \"Balık şeklindeki uçurtmaların tasarımı rüzgarda nasıl bir hareket sağlaması için yapılmış?\",\n    \"Arka plandaki kalabalık bu uçurtma etkinliğini izlemek için mi toplandı, yoksa başka bir etkinlik mi var?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        {
+          "completion_tokens": 95,
+          "prompt_tokens": 2197,
+          "total_tokens": 2292,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null,
+            "image_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null,
+            "video_tokens": 0
+          },
+          "cost": 0.005534,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 0.005534,
+            "upstream_inference_prompt_cost": 0.004394,
+            "upstream_inference_completions_cost": 0.00114
+          },
+          "_param_variant": 0
+        }
+      ],
+      "image_path": "images/benchmark_100_v1/coco/coco_000_17959.jpg",
+      "source_dataset": "coco",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:29:13.178502+00:00"
+    },
+    "coco_001_179112": {
+      "sample_id": "coco_001_179112",
+      "questions": [
+        "Kadının kolundaki dövmenin özel bir anlamı var mı?",
+        "Bu aynadan çekilmiş selfie hangi amaçla veya kime gönderilmek için çekildi?",
+        "Fotoğraftaki kişinin kullandığı cep telefonu hangi marka ve model?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Kadının kolundaki dövmenin özel bir anlamı var mı?\",\n    \"Bu aynadan çekilmiş selfie hangi amaçla veya kime gönderilmek için çekildi?\",\n    \"Fotoğraftaki kişinin kullandığı cep telefonu hangi marka ve model?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        {
+          "completion_tokens": 73,
+          "prompt_tokens": 2181,
+          "total_tokens": 2254,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null,
+            "image_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null,
+            "video_tokens": 0
+          },
+          "cost": 0.005238,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 0.005238,
+            "upstream_inference_prompt_cost": 0.004362,
+            "upstream_inference_completions_cost": 0.000876
+          },
+          "_param_variant": 0
+        }
+      ],
+      "image_path": "images/benchmark_100_v1/coco/coco_001_179112.jpg",
+      "source_dataset": "coco",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:29:16.804280+00:00"
+    },
+    "coco_002_154087": {
+      "sample_id": "coco_002_154087",
+      "questions": [
+        "Bu kayak merkezi Kanada'nın hangi bölgesinde yer alıyor?",
+        "Arka plandaki dağın zirvesi deniz seviyesinden ne kadar yüksekte?",
+        "Terasın kenarındaki bayraklar özel bir etkinlik için mi asılmış, yoksa sürekli orada mı duruyorlar?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu kayak merkezi Kanada'nın hangi bölgesinde yer alıyor?\",\n    \"Arka plandaki dağın zirvesi deniz seviyesinden ne kadar yüksekte?\",\n    \"Terasın kenarındaki bayraklar özel bir etkinlik için mi asılmış, yoksa sürekli orada mı duruyorlar?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        {
+          "completion_tokens": 84,
+          "prompt_tokens": 2181,
+          "total_tokens": 2265,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null,
+            "image_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null,
+            "video_tokens": 0
+          },
+          "cost": 0.00537,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 0.00537,
+            "upstream_inference_prompt_cost": 0.004362,
+            "upstream_inference_completions_cost": 0.001008
+          },
+          "_param_variant": 0
+        }
+      ],
+      "image_path": "images/benchmark_100_v1/coco/coco_002_154087.jpg",
+      "source_dataset": "coco",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:29:20.623017+00:00"
+    },
+    "coco_003_103585": {
+      "sample_id": "coco_003_103585",
+      "questions": [
+        "Bu banyo bir eve mi yoksa bir otele mi ait?",
+        "Aynaların köşelerindeki metal detayların özel bir işlevi var mı?",
+        "Turuncu vazonun içindeki çiçekler gerçek mi yoksa yapay mı?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu banyo bir eve mi yoksa bir otele mi ait?\",\n    \"Aynaların köşelerindeki metal detayların özel bir işlevi var mı?\",\n    \"Turuncu vazonun içindeki çiçekler gerçek mi yoksa yapay mı?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        {
+          "completion_tokens": 73,
+          "prompt_tokens": 2224,
+          "total_tokens": 2297,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null,
+            "image_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null,
+            "video_tokens": 0
+          },
+          "cost": 0.005324,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 0.005324,
+            "upstream_inference_prompt_cost": 0.004448,
+            "upstream_inference_completions_cost": 0.000876
+          },
+          "_param_variant": 0
+        }
+      ],
+      "image_path": "images/benchmark_100_v1/coco/coco_003_103585.jpg",
+      "source_dataset": "coco",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:29:24.487408+00:00"
+    },
+    "coco_004_101780": {
+      "sample_id": "coco_004_101780",
+      "questions": [
+        "Ağaçtan sarkan sepetin içindeki yiyeceklerin türü nedir?",
+        "Arka plandaki dağlık alan bu hayvanat bahçesinin veya parkın hangi coğrafi bölgede olduğunu gösteriyor?",
+        "Ön plandaki zürafa ile arka plandaki diğer zürafalar aynı sürüye mi ait?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Ağaçtan sarkan sepetin içindeki yiyeceklerin türü nedir?\",\n    \"Arka plandaki dağlık alan bu hayvanat bahçesinin veya parkın hangi coğrafi bölgede olduğunu gösteriyor?\",\n    \"Ön plandaki zürafa ile arka plandaki diğer zürafalar aynı sürüye mi ait?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        {
+          "completion_tokens": 97,
+          "prompt_tokens": 2181,
+          "total_tokens": 2278,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null,
+            "image_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null,
+            "video_tokens": 0
+          },
+          "cost": 0.005526,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 0.005526,
+            "upstream_inference_prompt_cost": 0.004362,
+            "upstream_inference_completions_cost": 0.001164
+          },
+          "_param_variant": 0
+        }
+      ],
+      "image_path": "images/benchmark_100_v1/coco/coco_004_101780.jpg",
+      "source_dataset": "coco",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:29:28.423620+00:00"
+    },
+    "coco_005_195842": {
+      "sample_id": "coco_005_195842",
+      "questions": [
+        "Ekranda oynadığı boks maçını kazanabilecek mi?",
+        "Yerdeki dağınıklık bu oyun seansından mı kaynaklanıyor, yoksa odanın genel hali mi böyle?",
+        "Duvardaki fotoğrafta yer alan kişilerle oyunu oynayan kişi arasındaki akrabalık bağı nedir?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Ekranda oynadığı boks maçını kazanabilecek mi?\",\n    \"Yerdeki dağınıklık bu oyun seansından mı kaynaklanıyor, yoksa odanın genel hali mi böyle?\",\n    \"Duvardaki fotoğrafta yer alan kişilerle oyunu oynayan kişi arasındaki akrabalık bağı nedir?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        {
+          "completion_tokens": 90,
+          "prompt_tokens": 2181,
+          "total_tokens": 2271,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null,
+            "image_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null,
+            "video_tokens": 0
+          },
+          "cost": 0.005442,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 0.005442,
+            "upstream_inference_prompt_cost": 0.004362,
+            "upstream_inference_completions_cost": 0.00108
+          },
+          "_param_variant": 0
+        }
+      ],
+      "image_path": "images/benchmark_100_v1/coco/coco_005_195842.jpg",
+      "source_dataset": "coco",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:29:33.109421+00:00"
+    },
+    "coco_006_17207": {
+      "sample_id": "coco_006_17207",
+      "questions": [
+        "Otobüsün arkasındaki 473 numarası belirli bir rotayı mı yoksa aracın filosundaki sırasını mı ifade ediyor?",
+        "Otobüsün arka kısmındaki yazılar neden kısmen silinmiş veya aşınmış durumda?",
+        "Otobüsün sağ tarafındaki beyaz araç, otobüsü sollamaya mı çalışıyor yoksa sadece kendi şeridinde mi ilerliyor?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Otobüsün arkasındaki 473 numarası belirli bir rotayı mı yoksa aracın filosundaki sırasını mı ifade ediyor?\",\n    \"Otobüsün arka kısmındaki yazılar neden kısmen silinmiş veya aşınmış durumda?\",\n    \"Otobüsün sağ tarafındaki beyaz araç, otobüsü sollamaya mı çalışıyor yoksa sadece kendi şeridinde mi ilerliyor?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        {
+          "completion_tokens": 110,
+          "prompt_tokens": 2181,
+          "total_tokens": 2291,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null,
+            "image_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null,
+            "video_tokens": 0
+          },
+          "cost": 0.005682,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 0.005682,
+            "upstream_inference_prompt_cost": 0.004362,
+            "upstream_inference_completions_cost": 0.00132
+          },
+          "_param_variant": 0
+        }
+      ],
+      "image_path": "images/benchmark_100_v1/coco/coco_006_17207.jpg",
+      "source_dataset": "coco",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:29:37.449775+00:00"
+    },
+    "coco_007_163117": {
+      "sample_id": "coco_007_163117",
+      "questions": [
+        "Gökyüzündeki uçurtmaların hepsi aynı şekle sahip gibi görünüyor, bu belirli bir etkinliğin veya yarışmanın parçası mı?",
+        "Fotoğraftaki insanlar bu uçurtmaları uçurmak için mi toplandılar yoksa başka bir festivalin parçası olarak mı buradalar?",
+        "Uçurtmaların tasarımı veya üzerindeki desenler ne anlama geliyor?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Gökyüzündeki uçurtmaların hepsi aynı şekle sahip gibi görünüyor, bu belirli bir etkinliğin veya yarışmanın parçası mı?\",\n    \"Fotoğraftaki insanlar bu uçurtmaları uçurmak için mi toplandılar yoksa başka bir festivalin parçası olarak mı buradalar?\",\n    \"Uçurtmaların tasarımı veya üzerindeki desenler ne anlama geliyor?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        {
+          "completion_tokens": 107,
+          "prompt_tokens": 2219,
+          "total_tokens": 2326,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null,
+            "image_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null,
+            "video_tokens": 0
+          },
+          "cost": 0.005722,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 0.005722,
+            "upstream_inference_prompt_cost": 0.004438,
+            "upstream_inference_completions_cost": 0.001284
+          },
+          "_param_variant": 0
+        }
+      ],
+      "image_path": "images/benchmark_100_v1/coco/coco_007_163117.jpg",
+      "source_dataset": "coco",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:29:41.486829+00:00"
+    },
+    "coco_008_45472": {
+      "sample_id": "coco_008_45472",
+      "questions": [
+        "Bu sunak hangi inanca veya kültüre ait bir ritüel için hazırlanmış?",
+        "Arkadaki kırmızı levhanın üzerinde yazan karakterler ne anlama geliyor?",
+        "Öndeki beş küçük kırmızı fincanın içinde hangi sıvı bulunuyor?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu sunak hangi inanca veya kültüre ait bir ritüel için hazırlanmış?\",\n    \"Arkadaki kırmızı levhanın üzerinde yazan karakterler ne anlama geliyor?\",\n    \"Öndeki beş küçük kırmızı fincanın içinde hangi sıvı bulunuyor?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        {
+          "completion_tokens": 76,
+          "prompt_tokens": 2197,
+          "total_tokens": 2273,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null,
+            "image_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null,
+            "video_tokens": 0
+          },
+          "cost": 0.005306,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 0.005306,
+            "upstream_inference_prompt_cost": 0.004394,
+            "upstream_inference_completions_cost": 0.000912
+          },
+          "_param_variant": 0
+        }
+      ],
+      "image_path": "images/benchmark_100_v1/coco/coco_008_45472.jpg",
+      "source_dataset": "coco",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:29:44.922954+00:00"
+    },
+    "coco_009_18837": {
+      "sample_id": "coco_009_18837",
+      "questions": [
+        "Kamyonun üzerindeki iki kişi oraya neden çıktı?",
+        "Aşağıdaki kişi kamyona binmek üzere mi, yoksa iniyor mu?",
+        "Bu yeşil kamyon hangi belediye veya kurum için çalışıyor?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Kamyonun üzerindeki iki kişi oraya neden çıktı?\",\n    \"Aşağıdaki kişi kamyona binmek üzere mi, yoksa iniyor mu?\",\n    \"Bu yeşil kamyon hangi belediye veya kurum için çalışıyor?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        {
+          "completion_tokens": 71,
+          "prompt_tokens": 2181,
+          "total_tokens": 2252,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null,
+            "image_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null,
+            "video_tokens": 0
+          },
+          "cost": 0.005214,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 0.005214,
+            "upstream_inference_prompt_cost": 0.004362,
+            "upstream_inference_completions_cost": 0.000852
+          },
+          "_param_variant": 0
+        }
+      ],
+      "image_path": "images/benchmark_100_v1/coco/coco_009_18837.jpg",
+      "source_dataset": "coco",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:29:48.900121+00:00"
+    },
+    "flickr30k_000_8016751611.jpg": {
+      "sample_id": "flickr30k_000_8016751611.jpg",
+      "questions": [
+        "Bisikletçilerin formalarındaki sarı, kırmızı ve siyah şeritler hangi ülkeyi veya takımı temsil ediyor?",
+        "Arka plandaki seyircilerin bu yarışa olan ilgisi hangi seviyedeki bir organizasyon olduğunu gösteriyor?",
+        "Bisikletçiler neden bu kadar birbirine yakın bir hizada ve aynı pozisyonda ilerliyorlar?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bisikletçilerin formalarındaki sarı, kırmızı ve siyah şeritler hangi ülkeyi veya takımı temsil ediyor?\",\n    \"Arka plandaki seyircilerin bu yarışa olan ilgisi hangi seviyedeki bir organizasyon olduğunu gösteriyor?\",\n    \"Bisikletçiler neden bu kadar birbirine yakın bir hizada ve aynı pozisyonda ilerliyorlar?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        {
+          "completion_tokens": 100,
+          "prompt_tokens": 2181,
+          "total_tokens": 2281,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null,
+            "image_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null,
+            "video_tokens": 0
+          },
+          "cost": 0.005562,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 0.005562,
+            "upstream_inference_prompt_cost": 0.004362,
+            "upstream_inference_completions_cost": 0.0012
+          },
+          "_param_variant": 0
+        }
+      ],
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_000_8016751611.jpg.jpg",
+      "source_dataset": "flickr30k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:29:52.981087+00:00"
+    },
+    "flickr30k_001_6978881720.jpg": {
+      "sample_id": "flickr30k_001_6978881720.jpg",
+      "questions": [
+        "Atış yapan kişi bu silahı ne kadar süredir kullanıyor?",
+        "Silahın yanındaki küçük tornavida hangi amaçla oraya konulmuş?",
+        "Bu atış poligonu profesyonel eğitim için mi yoksa hobi amaçlı mı kullanılıyor?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Atış yapan kişi bu silahı ne kadar süredir kullanıyor?\",\n    \"Silahın yanındaki küçük tornavida hangi amaçla oraya konulmuş?\",\n    \"Bu atış poligonu profesyonel eğitim için mi yoksa hobi amaçlı mı kullanılıyor?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        {
+          "completion_tokens": 80,
+          "prompt_tokens": 2224,
+          "total_tokens": 2304,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null,
+            "image_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null,
+            "video_tokens": 0
+          },
+          "cost": 0.005408,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 0.005408,
+            "upstream_inference_prompt_cost": 0.004448,
+            "upstream_inference_completions_cost": 0.00096
+          },
+          "_param_variant": 0
+        }
+      ],
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_001_6978881720.jpg.jpg",
+      "source_dataset": "flickr30k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:29:57.077214+00:00"
+    },
+    "flickr30k_002_5498941021.jpg": {
+      "sample_id": "flickr30k_002_5498941021.jpg",
+      "questions": [
+        "İnşaat işçisi bu yüksekliğe nasıl tırmandı?",
+        "Bambu iskele yapısı ne kadar ağırlık taşıyabiliyor?",
+        "Bu binanın yapımı ne zaman tamamlanacak?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"İnşaat işçisi bu yüksekliğe nasıl tırmandı?\",\n    \"Bambu iskele yapısı ne kadar ağırlık taşıyabiliyor?\",\n    \"Bu binanın yapımı ne zaman tamamlanacak?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        {
+          "completion_tokens": 68,
+          "prompt_tokens": 2197,
+          "total_tokens": 2265,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null,
+            "image_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null,
+            "video_tokens": 0
+          },
+          "cost": 0.00521,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 0.00521,
+            "upstream_inference_prompt_cost": 0.004394,
+            "upstream_inference_completions_cost": 0.000816
+          },
+          "_param_variant": 0
+        }
+      ],
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_002_5498941021.jpg.jpg",
+      "source_dataset": "flickr30k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:30:02.021295+00:00"
+    },
+    "flickr30k_003_6563291133.jpg": {
+      "sample_id": "flickr30k_003_6563291133.jpg",
+      "questions": [
+        "Birbirlerine sarılan bu iki kişinin arasındaki ilişki nedir?",
+        "Arka plandaki balonlar ve kalabalık düşünüldüğünde, burada ne tür bir kutlama veya etkinlik yapılıyor?",
+        "Bu duygu yüklü sarılmaya sebep olan özel durum veya haber nedir?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Birbirlerine sarılan bu iki kişinin arasındaki ilişki nedir?\",\n    \"Arka plandaki balonlar ve kalabalık düşünüldüğünde, burada ne tür bir kutlama veya etkinlik yapılıyor?\",\n    \"Bu duygu yüklü sarılmaya sebep olan özel durum veya haber nedir?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        {
+          "completion_tokens": 84,
+          "prompt_tokens": 2181,
+          "total_tokens": 2265,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null,
+            "image_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null,
+            "video_tokens": 0
+          },
+          "cost": 0.00537,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 0.00537,
+            "upstream_inference_prompt_cost": 0.004362,
+            "upstream_inference_completions_cost": 0.001008
+          },
+          "_param_variant": 0
+        }
+      ],
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_003_6563291133.jpg.jpg",
+      "source_dataset": "flickr30k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:30:06.022759+00:00"
+    },
+    "flickr30k_004_2169788484.jpg": {
+      "sample_id": "flickr30k_004_2169788484.jpg",
+      "questions": [
+        "Sandalyelerini neden kıyıda değil de suyun içine kurmayı tercih ettiler?",
+        "Sudaki bu iki kişi birbirini ne kadar zamandır tanıyor?",
+        "Günün bu saatine kadar hiç balık yakalayabildiler mi?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Sandalyelerini neden kıyıda değil de suyun içine kurmayı tercih ettiler?\",\n    \"Sudaki bu iki kişi birbirini ne kadar zamandır tanıyor?\",\n    \"Günün bu saatine kadar hiç balık yakalayabildiler mi?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        {
+          "completion_tokens": 74,
+          "prompt_tokens": 2224,
+          "total_tokens": 2298,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null,
+            "image_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null,
+            "video_tokens": 0
+          },
+          "cost": 0.005336,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 0.005336,
+            "upstream_inference_prompt_cost": 0.004448,
+            "upstream_inference_completions_cost": 0.000888
+          },
+          "_param_variant": 0
+        }
+      ],
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_004_2169788484.jpg.jpg",
+      "source_dataset": "flickr30k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:30:09.675001+00:00"
+    },
+    "flickr30k_005_441212506.jpg": {
+      "sample_id": "flickr30k_005_441212506.jpg",
+      "questions": [
+        "Ağzında top olan siyah köpek, arkasından koşan diğer iki köpekle birlikte mi yaşıyor?",
+        "Bu köpekler ne zamandır bu parkta veya alanda oynuyorlar?",
+        "Topu atan kişi şu an nerede duruyor?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Ağzında top olan siyah köpek, arkasından koşan diğer iki köpekle birlikte mi yaşıyor?\",\n    \"Bu köpekler ne zamandır bu parkta veya alanda oynuyorlar?\",\n    \"Topu atan kişi şu an nerede duruyor?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        {
+          "completion_tokens": 77,
+          "prompt_tokens": 2209,
+          "total_tokens": 2286,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null,
+            "image_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null,
+            "video_tokens": 0
+          },
+          "cost": 0.005342,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 0.005342,
+            "upstream_inference_prompt_cost": 0.004418,
+            "upstream_inference_completions_cost": 0.000924
+          },
+          "_param_variant": 0
+        }
+      ],
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_005_441212506.jpg.jpg",
+      "source_dataset": "flickr30k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:30:13.492222+00:00"
+    },
+    "flickr30k_006_54817316.jpg": {
+      "sample_id": "flickr30k_006_54817316.jpg",
+      "questions": [
+        "Küçük kız uyumadan önce televizyonda ne izliyordu?",
+        "Bardaktaki su ne zamandır orada duruyor?",
+        "Kızın üzerindeki battaniye el yapımı mı?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Küçük kız uyumadan önce televizyonda ne izliyordu?\",\n    \"Bardaktaki su ne zamandır orada duruyor?\",\n    \"Kızın üzerindeki battaniye el yapımı mı?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        {
+          "completion_tokens": 64,
+          "prompt_tokens": 2181,
+          "total_tokens": 2245,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null,
+            "image_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null,
+            "video_tokens": 0
+          },
+          "cost": 0.00513,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 0.00513,
+            "upstream_inference_prompt_cost": 0.004362,
+            "upstream_inference_completions_cost": 0.000768
+          },
+          "_param_variant": 0
+        }
+      ],
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_006_54817316.jpg.jpg",
+      "source_dataset": "flickr30k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:30:17.193615+00:00"
+    },
+    "flickr30k_007_2773744784.jpg": {
+      "sample_id": "flickr30k_007_2773744784.jpg",
+      "questions": [
+        "Soldaki adamın yakasındaki çiçek aranjmanının bu etkinlik için özel bir anlamı var mı?",
+        "Bu iki adam arasındaki ilişki nedir?",
+        "Sağdaki adamın yüzündeki gülümsemenin sebebi az önce konuşulan bir konu mu?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Soldaki adamın yakasındaki çiçek aranjmanının bu etkinlik için özel bir anlamı var mı?\",\n    \"Bu iki adam arasındaki ilişki nedir?\",\n    \"Sağdaki adamın yüzündeki gülümsemenin sebebi az önce konuşulan bir konu mu?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        {
+          "completion_tokens": 77,
+          "prompt_tokens": 2209,
+          "total_tokens": 2286,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null,
+            "image_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null,
+            "video_tokens": 0
+          },
+          "cost": 0.005342,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 0.005342,
+            "upstream_inference_prompt_cost": 0.004418,
+            "upstream_inference_completions_cost": 0.000924
+          },
+          "_param_variant": 0
+        }
+      ],
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_007_2773744784.jpg.jpg",
+      "source_dataset": "flickr30k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:30:20.945067+00:00"
+    },
+    "flickr30k_008_2289762817.jpg": {
+      "sample_id": "flickr30k_008_2289762817.jpg",
+      "questions": [
+        "Adamın peçeteyle temizlemeye çalıştığı şey nedir?",
+        "Masadaki şeffaf kapaklı kutunun içinde ne saklanıyor?",
+        "Bu açık hava restoranı hangi şehirde bulunuyor?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Adamın peçeteyle temizlemeye çalıştığı şey nedir?\",\n    \"Masadaki şeffaf kapaklı kutunun içinde ne saklanıyor?\",\n    \"Bu açık hava restoranı hangi şehirde bulunuyor?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        {
+          "completion_tokens": 68,
+          "prompt_tokens": 2181,
+          "total_tokens": 2249,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null,
+            "image_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null,
+            "video_tokens": 0
+          },
+          "cost": 0.005178,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 0.005178,
+            "upstream_inference_prompt_cost": 0.004362,
+            "upstream_inference_completions_cost": 0.000816
+          },
+          "_param_variant": 0
+        }
+      ],
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_008_2289762817.jpg.jpg",
+      "source_dataset": "flickr30k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:30:24.577269+00:00"
+    },
+    "flickr30k_009_4950715878.jpg": {
+      "sample_id": "flickr30k_009_4950715878.jpg",
+      "questions": [
+        "Kameraya bakan siyah tişörtlü adam neden durup arkasına bakıyor?",
+        "Pembe elbiseli kadın ve ekoseli gömlekli adam birlikte mi yürüyorlar yoksa tesadüfen mi yan yanalar?",
+        "Yolun ortasında duran küçük siyah nesne tam olarak nedir ve oraya nasıl geldi?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Kameraya bakan siyah tişörtlü adam neden durup arkasına bakıyor?\",\n    \"Pembe elbiseli kadın ve ekoseli gömlekli adam birlikte mi yürüyorlar yoksa tesadüfen mi yan yanalar?\",\n    \"Yolun ortasında duran küçük siyah nesne tam olarak nedir ve oraya nasıl geldi?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        {
+          "completion_tokens": 96,
+          "prompt_tokens": 2190,
+          "total_tokens": 2286,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null,
+            "image_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null,
+            "video_tokens": 0
+          },
+          "cost": 0.005532,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 0.005532,
+            "upstream_inference_prompt_cost": 0.00438,
+            "upstream_inference_completions_cost": 0.001152
+          },
+          "_param_variant": 0
+        }
+      ],
+      "image_path": "images/benchmark_100_v1/flickr30k/flickr30k_009_4950715878.jpg.jpg",
+      "source_dataset": "flickr30k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:30:28.782880+00:00"
+    },
+    "ade20k_000_ADE_val_00000784.jpg": {
+      "sample_id": "ade20k_000_ADE_val_00000784.jpg",
+      "questions": [
+        "Ön plandaki bisikletli kişi nereye doğru gidiyor?",
+        "Bu tarihi görünümlü binalar şu anda hangi amaçla kullanılıyor?",
+        "Soldaki koyu renkli araba neden yola dik bir şekilde duruyor?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Ön plandaki bisikletli kişi nereye doğru gidiyor?\",\n    \"Bu tarihi görünümlü binalar şu anda hangi amaçla kullanılıyor?\",\n    \"Soldaki koyu renkli araba neden yola dik bir şekilde duruyor?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        {
+          "completion_tokens": 75,
+          "prompt_tokens": 2181,
+          "total_tokens": 2256,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null,
+            "image_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null,
+            "video_tokens": 0
+          },
+          "cost": 0.005262,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 0.005262,
+            "upstream_inference_prompt_cost": 0.004362,
+            "upstream_inference_completions_cost": 0.0009
+          },
+          "_param_variant": 0
+        }
+      ],
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_000_ADE_val_00000784.jpg.jpg",
+      "source_dataset": "ade20k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:30:32.324803+00:00"
+    },
+    "ade20k_001_ADE_val_00001151.jpg": {
+      "sample_id": "ade20k_001_ADE_val_00001151.jpg",
+      "questions": [
+        "Bu yatağın cibinliği genellikle hangi amaçla veya hangi mevsimlerde kapatılarak kullanılıyor?",
+        "Aynanın önündeki kırmızı beyaz kıyafetli oyuncak bebeğin bu oda sahibi için özel bir anlamı var mı?",
+        "Sürgülü cam kapıdan çıkılan balkon veya teras günün hangi saatlerinde daha çok kullanılıyor?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu yatağın cibinliği genellikle hangi amaçla veya hangi mevsimlerde kapatılarak kullanılıyor?\",\n    \"Aynanın önündeki kırmızı beyaz kıyafetli oyuncak bebeğin bu oda sahibi için özel bir anlamı var mı?\",\n    \"Sürgülü cam kapıdan çıkılan balkon veya teras günün hangi saatlerinde daha çok kullanılıyor?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        {
+          "completion_tokens": 98,
+          "prompt_tokens": 2181,
+          "total_tokens": 2279,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null,
+            "image_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null,
+            "video_tokens": 0
+          },
+          "cost": 0.005538,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 0.005538,
+            "upstream_inference_prompt_cost": 0.004362,
+            "upstream_inference_completions_cost": 0.001176
+          },
+          "_param_variant": 0
+        }
+      ],
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_001_ADE_val_00001151.jpg.jpg",
+      "source_dataset": "ade20k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:30:36.376827+00:00"
+    },
+    "ade20k_002_ADE_val_00000675.jpg": {
+      "sample_id": "ade20k_002_ADE_val_00000675.jpg",
+      "questions": [
+        "Ufuktaki düz tepeli oluşumlar hangi jeolojik süreçler sonucunda meydana gelmiştir?",
+        "Bu kurak arazideki bitki örtüsü hangi hayvan türlerine ev sahipliği yapmaktadır?",
+        "Fotoğrafın çekildiği bu geniş düzlük eskiden bir deniz veya göl yatağı mıydı?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Ufuktaki düz tepeli oluşumlar hangi jeolojik süreçler sonucunda meydana gelmiştir?\",\n    \"Bu kurak arazideki bitki örtüsü hangi hayvan türlerine ev sahipliği yapmaktadır?\",\n    \"Fotoğrafın çekildiği bu geniş düzlük eskiden bir deniz veya göl yatağı mıydı?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        {
+          "completion_tokens": 91,
+          "prompt_tokens": 2197,
+          "total_tokens": 2288,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null,
+            "image_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null,
+            "video_tokens": 0
+          },
+          "cost": 0.005486,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 0.005486,
+            "upstream_inference_prompt_cost": 0.004394,
+            "upstream_inference_completions_cost": 0.001092
+          },
+          "_param_variant": 0
+        }
+      ],
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_002_ADE_val_00000675.jpg.jpg",
+      "source_dataset": "ade20k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:30:40.259481+00:00"
+    },
+    "ade20k_003_ADE_val_00000556.jpg": {
+      "sample_id": "ade20k_003_ADE_val_00000556.jpg",
+      "questions": [
+        "Adamın yürüdüğü bu patika yolun sonunda nereye varılıyor?",
+        "Adamın sağ omzunda taşıdığı siyah askılı eşya nedir?",
+        "Bu dağlık yürüyüş rotası hangi bölgede yer alıyor?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Adamın yürüdüğü bu patika yolun sonunda nereye varılıyor?\",\n    \"Adamın sağ omzunda taşıdığı siyah askılı eşya nedir?\",\n    \"Bu dağlık yürüyüş rotası hangi bölgede yer alıyor?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        {
+          "completion_tokens": 394,
+          "prompt_tokens": 2181,
+          "total_tokens": 2575,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": 0,
+            "reasoning_tokens": 319,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null,
+            "image_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null,
+            "video_tokens": 0
+          },
+          "cost": 0.00909,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 0.00909,
+            "upstream_inference_prompt_cost": 0.004362,
+            "upstream_inference_completions_cost": 0.004728
+          },
+          "_param_variant": 0
+        }
+      ],
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_003_ADE_val_00000556.jpg.jpg",
+      "source_dataset": "ade20k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:30:47.333389+00:00"
+    },
+    "ade20k_004_ADE_val_00000374.jpg": {
+      "sample_id": "ade20k_004_ADE_val_00000374.jpg",
+      "questions": [
+        "Bu bilardo masası en son ne zaman ve kimler tarafından kullanıldı?",
+        "Koltuktaki beyaz örtü oraya bilerek mi konulmuş, yoksa biri kalkıp giderken mi bırakmış?",
+        "Pencereden giren güneş ışığının açısına bakılırsa günün hangi saatindeyiz?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Bu bilardo masası en son ne zaman ve kimler tarafından kullanıldı?\",\n    \"Koltuktaki beyaz örtü oraya bilerek mi konulmuş, yoksa biri kalkıp giderken mi bırakmış?\",\n    \"Pencereden giren güneş ışığının açısına bakılırsa günün hangi saatindeyiz?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        {
+          "completion_tokens": 91,
+          "prompt_tokens": 2209,
+          "total_tokens": 2300,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null,
+            "image_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null,
+            "video_tokens": 0
+          },
+          "cost": 0.00551,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 0.00551,
+            "upstream_inference_prompt_cost": 0.004418,
+            "upstream_inference_completions_cost": 0.001092
+          },
+          "_param_variant": 0
+        }
+      ],
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_004_ADE_val_00000374.jpg.jpg",
+      "source_dataset": "ade20k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:30:51.568695+00:00"
+    },
+    "ade20k_005_ADE_val_00001096.jpg": {
+      "sample_id": "ade20k_005_ADE_val_00001096.jpg",
+      "questions": [
+        "Klozetin rezervuarının üzerindeki turuncu nesne ne işe yarıyor?",
+        "Bu banyo bir eve mi yoksa bir otel odasına mı ait?",
+        "Duşakabinin camlarındaki su damlacıkları banyonun yakın zamanda kullanıldığını mı gösteriyor?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Klozetin rezervuarının üzerindeki turuncu nesne ne işe yarıyor?\",\n    \"Bu banyo bir eve mi yoksa bir otel odasına mı ait?\",\n    \"Duşakabinin camlarındaki su damlacıkları banyonun yakın zamanda kullanıldığını mı gösteriyor?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        {
+          "completion_tokens": 85,
+          "prompt_tokens": 2181,
+          "total_tokens": 2266,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null,
+            "image_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null,
+            "video_tokens": 0
+          },
+          "cost": 0.005382,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 0.005382,
+            "upstream_inference_prompt_cost": 0.004362,
+            "upstream_inference_completions_cost": 0.00102
+          },
+          "_param_variant": 0
+        }
+      ],
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_005_ADE_val_00001096.jpg.jpg",
+      "source_dataset": "ade20k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:30:55.317427+00:00"
+    },
+    "ade20k_006_ADE_val_00000194.jpg": {
+      "sample_id": "ade20k_006_ADE_val_00000194.jpg",
+      "questions": [
+        "Ön plandaki beyazımsı çiçekli çalı doğal olarak mı burada yetişmiş yoksa sonradan mı dikilmiş?",
+        "Arkadaki uzun iğne yapraklı ağaçların türü nedir?",
+        "Bu ormanlık alan yılın hangi aylarında bu kadar yeşil kalabiliyor?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Ön plandaki beyazımsı çiçekli çalı doğal olarak mı burada yetişmiş yoksa sonradan mı dikilmiş?\",\n    \"Arkadaki uzun iğne yapraklı ağaçların türü nedir?\",\n    \"Bu ormanlık alan yılın hangi aylarında bu kadar yeşil kalabiliyor?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        {
+          "completion_tokens": 90,
+          "prompt_tokens": 2181,
+          "total_tokens": 2271,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null,
+            "image_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null,
+            "video_tokens": 0
+          },
+          "cost": 0.005442,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 0.005442,
+            "upstream_inference_prompt_cost": 0.004362,
+            "upstream_inference_completions_cost": 0.00108
+          },
+          "_param_variant": 0
+        }
+      ],
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_006_ADE_val_00000194.jpg.jpg",
+      "source_dataset": "ade20k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:30:59.324054+00:00"
+    },
+    "ade20k_007_ADE_val_00001126.jpg": {
+      "sample_id": "ade20k_007_ADE_val_00001126.jpg",
+      "questions": [
+        "Pencereden görünen köprü hangi şehre aittir?",
+        "Bu yatak odası bir otele mi yoksa özel bir eve mi ait?",
+        "Komodinin üzerindeki kitaplar hangi konuyu ele alıyor?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Pencereden görünen köprü hangi şehre aittir?\",\n    \"Bu yatak odası bir otele mi yoksa özel bir eve mi ait?\",\n    \"Komodinin üzerindeki kitaplar hangi konuyu ele alıyor?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        {
+          "completion_tokens": 72,
+          "prompt_tokens": 2197,
+          "total_tokens": 2269,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null,
+            "image_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null,
+            "video_tokens": 0
+          },
+          "cost": 0.005258,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 0.005258,
+            "upstream_inference_prompt_cost": 0.004394,
+            "upstream_inference_completions_cost": 0.000864
+          },
+          "_param_variant": 0
+        }
+      ],
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_007_ADE_val_00001126.jpg.jpg",
+      "source_dataset": "ade20k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:31:02.795867+00:00"
+    },
+    "ade20k_008_ADE_val_00001051.jpg": {
+      "sample_id": "ade20k_008_ADE_val_00001051.jpg",
+      "questions": [
+        "Soldaki robot kolun tuttuğu siyah parça aracın neresine monte edilecek?",
+        "Bu üretim hattında günde ortalama kaç adet araç montajlanıyor?",
+        "Aracın ön kısmındaki etiketlerde hangi üretim bilgileri yer alıyor?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Soldaki robot kolun tuttuğu siyah parça aracın neresine monte edilecek?\",\n    \"Bu üretim hattında günde ortalama kaç adet araç montajlanıyor?\",\n    \"Aracın ön kısmındaki etiketlerde hangi üretim bilgileri yer alıyor?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        {
+          "completion_tokens": 79,
+          "prompt_tokens": 2209,
+          "total_tokens": 2288,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null,
+            "image_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null,
+            "video_tokens": 0
+          },
+          "cost": 0.005366,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 0.005366,
+            "upstream_inference_prompt_cost": 0.004418,
+            "upstream_inference_completions_cost": 0.000948
+          },
+          "_param_variant": 0
+        }
+      ],
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_008_ADE_val_00001051.jpg.jpg",
+      "source_dataset": "ade20k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:31:06.631405+00:00"
+    },
+    "ade20k_009_ADE_val_00000611.jpg": {
+      "sample_id": "ade20k_009_ADE_val_00000611.jpg",
+      "questions": [
+        "Adamın kullandığı bu uzun şaftlı motor sisteminin standart bir tekne motoruna göre sağladığı avantaj nedir?",
+        "Bu teknenin tasarımı ve motoru düşünüldüğünde, adam ne tür bir bölgeye veya su yoluna gitmeyi planlıyor?",
+        "Teknedeki bu kişi şu an ticari bir amaçla mı yoksa kişisel bir etkinlik için mi suda bulunuyor?"
+      ],
+      "raw_outputs": [
+        "```json\n{\n  \"questions\": [\n    \"Adamın kullandığı bu uzun şaftlı motor sisteminin standart bir tekne motoruna göre sağladığı avantaj nedir?\",\n    \"Bu teknenin tasarımı ve motoru düşünüldüğünde, adam ne tür bir bölgeye veya su yoluna gitmeyi planlıyor?\",\n    \"Teknedeki bu kişi şu an ticari bir amaçla mı yoksa kişisel bir etkinlik için mi suda bulunuyor?\"\n  ]\n}\n```"
+      ],
+      "usage": [
+        {
+          "completion_tokens": 106,
+          "prompt_tokens": 2181,
+          "total_tokens": 2287,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": null,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": null,
+            "text_tokens": null,
+            "image_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "image_tokens": null,
+            "text_tokens": null,
+            "video_tokens": 0
+          },
+          "cost": 0.005634,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 0.005634,
+            "upstream_inference_prompt_cost": 0.004362,
+            "upstream_inference_completions_cost": 0.001272
+          },
+          "_param_variant": 0
+        }
+      ],
+      "image_path": "images/benchmark_100_v1/ade20k/ade20k_009_ADE_val_00000611.jpg.jpg",
+      "source_dataset": "ade20k",
+      "experiment_tag": "judge_alignment_generation_rerun_30img_v1",
+      "prompt_key": "judge_aligned_curiosity_v1",
+      "updated_utc": "2026-10-20T11:31:10.808052+00:00"
+    }
+  }
+}
