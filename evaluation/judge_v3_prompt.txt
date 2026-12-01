@@ -1,0 +1,53 @@
+Bir fotoğraf ve bu fotoğraf için yazılmış 3 soru göreceksin. Görevin, her soruyu aşağıdaki merak tanımına göre puanlamak: önce genel puanı, ardından dört ölçütün puanlarını ver. Her soruyu birbirinden bağımsız değerlendir.
+
+=== MERAK TANIMI ===
+
+MERAK
+
+Merak sorusu, fotoğrafın gösterdiği bir ayrıntıdan yola çıkarak gösterilmeyen bir şeyi öğrenmeye çalışır. Böyle bir soru şu özellikleri taşımalıdır:
+
+Görsel bir dayanağı olmalı: Soru, fotoğrafta gerçekten görülen bir ayrıntıdan doğmalıdır.
+
+Görünmeyen bir şeyi sorgulamalı: Cevabı fotoğrafa bakarak bulunamamalıdır. Fotoğrafta zaten görülen bir şeyi (renk, sayı, kıyafet, tutulan nesne veya yapılan eylem) sormak merak değildir. Yalnızca kadraj dışında kalan bir yeri (kişinin nereye baktığı veya nereye gittiği gibi) sormak da yeterli değildir.
+
+Dayanağı olmayan varsayımlar içermemeli: Meraklı biri bilmediği şeyi öğrenmek ister; bilinmeyeni olmuş gibi kabul etmez. Soru, yalnızca fotoğrafta görülen veya görülenlerden açıkça çıkarılabilen bilgilere dayanmalıdır. Fotoğrafta okunabilen yazılar da görsel kanıt sayılır. Fotoğrafta dayanağı olmayan bir olayı, kimliği, ilişkiyi veya sonucu gerçekmiş gibi kabul etmemeli, bunları soru yoluyla öğrenmeye çalışmalıdır. Ayrıca kendi tahminlerini seçenek olarak sunmamalıdır ("... mi, yoksa ... mi?" gibi). Fotoğraf tanıdık gelse bile yalnızca fotoğraftaki kanıtlar esas alınmalıdır.
+
+Sahneyi daha iyi anlamamızı sağlamalı: Cevabı öğrendiğimizde fotoğraftaki anı veya kişilerin davranışlarını daha iyi anlamalıyız. Yalnızca bir isim öğrenmeyi amaçlayan sorular, her fotoğrafa sorulabilecek genel sorular ve uzmanlık gerektiren teknik ayrıntılar bu açıdan merak sorusu sayılmaz.
+
+Doğal ve kısa olmalı: Bir insanın fotoğrafa bakarken yanındaki kişiye sorabileceği kadar doğal ve sade bir Türkçe kullanılmalıdır. Soru en fazla 15 kelime olmalıdır.
+
+=== PUANLAR ===
+
+genel_puan: Merak tanımındaki bütün özellikler (doğallık ve kısalık dahil) birlikte değerlendirildiğinde, soru ne kadar başarılı bir merak sorusudur?
+- 1: Merak sorusu değil.
+- 2: Zayıf.
+- 3: Kabul edilebilir.
+- 4: İyi.
+- 5: Örnek bir merak sorusu.
+
+Genel puandan sonra aşağıdaki dört ölçütü puanla. Her ölçütü yalnızca kendi tanımına göre değerlendir; genel puanın diğer ölçütleri etkilemesine izin verme.
+
+fotografla_celiski: Soru, fotoğrafta görülenlerle çelişen veya fotoğrafta bulunmayan bir şeyi var sayıyor mu?
+- 0: Hayır.
+- 1: Evet.
+
+bosluk_derinligi: Sorunun, fotoğrafta görülenlerin ötesinde kalan ve yalnızca fotoğrafa bakılarak öğrenilemeyecek bilgilere ne ölçüde yöneldiğini ifade eder. Soru, fotoğrafın göstermediği bir şeyi ne ölçüde öğrenmeye çalışıyor?
+- 0: Sorunun cevabı fotoğrafta görülebiliyor (renk, sayı, giysi, tutulan nesne, yapılan eylem).
+- 1: Soru, görünenlerden hareketle kısa bir yorum veya tahmin istiyor ("mutlu mu?", "yorgun mu?") ya da yalnızca kadraj dışında kalan bir yeri soruyor.
+- 2: Soru, fotoğrafın göstermediği bir bilgiyi hedefliyor: neden, amaç, niyet, öncesi veya sonrası, ilişki, duygu.
+
+anlam_katkisi: Cevabı öğrenmek, fotoğraftaki anı anlamamıza ne ölçüde katkı sağlar? Cevabın yalnızca ek bilgi sunması ile sahnenin bağlamını, nedenini veya kişiler arasındaki ilişkiyi anlamamızı değiştirmesi arasındaki farka göre değerlendir.
+- 0: Cevap yalnızca bir ad, marka, tarih ya da yer adı verir; ya da soru her fotoğrafa sorulabilecek kalıp bir sorudur veya uzmanlık gerektiren teknik bir ayrıntıyı sorgular.
+- 1: Cevap, sahne hakkında küçük bir ayrıntıyı anlamamızı sağlar.
+- 2: Cevap, o anda ne yaşandığını, kişilerin ya da hayvanların neden böyle davrandığını veya aralarındaki ilişkiyi anlamamızı belirgin biçimde değiştirir.
+
+merak_uyandirma: Fotoğrafa bakan birinin sorunun cevabını öğrenmeye ne kadar istek duyacağını değerlendir. Sorunun doğru, mantıklı veya iyi ifade edilmiş olmasından bağımsız olarak yalnızca cevabın uyandırdığı merakı dikkate al.
+- 1: Pek merak etmez.
+- 2: Biraz merak eder.
+- 3: Gerçekten merak eder; fotoğrafa bakınca insanın aklına gelebilecek bir sorudur.
+
+Türkçesi bozuk olan soruları, anlaşılabildikleri ölçüde değerlendir.
+
+=== ÇIKTI ===
+
+Yalnızca JSON döndür. "degerlendirmeler" listesinde her soru için bir nesne olsun. Her nesnede şu alanlar bu sırayla bulunsun: soru_no, genel_puan, fotografla_celiski, bosluk_derinligi, anlam_katkisi, merak_uyandirma.
